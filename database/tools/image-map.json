@@ -1,0 +1,5346 @@
+[
+ {
+  "productId": 1,
+  "category": "beauty",
+  "oldName": "essence-mascara-lash-princess",
+  "type": "images",
+  "number": 1,
+  "newFile": "essence-mascara-lash-princess-1.webp"
+ },
+ {
+  "productId": 1,
+  "category": "beauty",
+  "oldName": "essence-mascara-lash-princess",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "essence-mascara-lash-princess.webp"
+ },
+ {
+  "productId": 2,
+  "category": "beauty",
+  "oldName": "eyeshadow-palette-with-mirror",
+  "type": "images",
+  "number": 1,
+  "newFile": "eyeshadow-palette-with-mirror-1.webp"
+ },
+ {
+  "productId": 2,
+  "category": "beauty",
+  "oldName": "eyeshadow-palette-with-mirror",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "eyeshadow-palette-with-mirror.webp"
+ },
+ {
+  "productId": 3,
+  "category": "beauty",
+  "oldName": "powder-canister",
+  "type": "images",
+  "number": 1,
+  "newFile": "powder-canister-1.webp"
+ },
+ {
+  "productId": 3,
+  "category": "beauty",
+  "oldName": "powder-canister",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "powder-canister.webp"
+ },
+ {
+  "productId": 4,
+  "category": "beauty",
+  "oldName": "red-lipstick",
+  "type": "images",
+  "number": 1,
+  "newFile": "red-lipstick-1.webp"
+ },
+ {
+  "productId": 4,
+  "category": "beauty",
+  "oldName": "red-lipstick",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "red-lipstick.webp"
+ },
+ {
+  "productId": 5,
+  "category": "beauty",
+  "oldName": "red-nail-polish",
+  "type": "images",
+  "number": 1,
+  "newFile": "red-nail-polish-1.webp"
+ },
+ {
+  "productId": 5,
+  "category": "beauty",
+  "oldName": "red-nail-polish",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "red-nail-polish.webp"
+ },
+ {
+  "productId": 6,
+  "category": "fragrances",
+  "oldName": "calvin-klein-ck-one",
+  "type": "images",
+  "number": 1,
+  "newFile": "calvin-klein-ck-one-1.webp"
+ },
+ {
+  "productId": 6,
+  "category": "fragrances",
+  "oldName": "calvin-klein-ck-one",
+  "type": "images",
+  "number": 2,
+  "newFile": "calvin-klein-ck-one-2.webp"
+ },
+ {
+  "productId": 6,
+  "category": "fragrances",
+  "oldName": "calvin-klein-ck-one",
+  "type": "images",
+  "number": 3,
+  "newFile": "calvin-klein-ck-one-3.webp"
+ },
+ {
+  "productId": 6,
+  "category": "fragrances",
+  "oldName": "calvin-klein-ck-one",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "calvin-klein-ck-one.webp"
+ },
+ {
+  "productId": 7,
+  "category": "fragrances",
+  "oldName": "chanel-coco-noir-eau-de",
+  "type": "images",
+  "number": 1,
+  "newFile": "chanel-coco-noir-eau-de-1.webp"
+ },
+ {
+  "productId": 7,
+  "category": "fragrances",
+  "oldName": "chanel-coco-noir-eau-de",
+  "type": "images",
+  "number": 2,
+  "newFile": "chanel-coco-noir-eau-de-2.webp"
+ },
+ {
+  "productId": 7,
+  "category": "fragrances",
+  "oldName": "chanel-coco-noir-eau-de",
+  "type": "images",
+  "number": 3,
+  "newFile": "chanel-coco-noir-eau-de-3.webp"
+ },
+ {
+  "productId": 7,
+  "category": "fragrances",
+  "oldName": "chanel-coco-noir-eau-de",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "chanel-coco-noir-eau-de.webp"
+ },
+ {
+  "productId": 8,
+  "category": "fragrances",
+  "oldName": "dior-j'adore",
+  "type": "images",
+  "number": 1,
+  "newFile": "dior-jadore-1.webp"
+ },
+ {
+  "productId": 8,
+  "category": "fragrances",
+  "oldName": "dior-j'adore",
+  "type": "images",
+  "number": 2,
+  "newFile": "dior-jadore-2.webp"
+ },
+ {
+  "productId": 8,
+  "category": "fragrances",
+  "oldName": "dior-j'adore",
+  "type": "images",
+  "number": 3,
+  "newFile": "dior-jadore-3.webp"
+ },
+ {
+  "productId": 8,
+  "category": "fragrances",
+  "oldName": "dior-j'adore",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "dior-jadore.webp"
+ },
+ {
+  "productId": 9,
+  "category": "fragrances",
+  "oldName": "dolce-shine-eau-de",
+  "type": "images",
+  "number": 1,
+  "newFile": "dolce-shine-eau-de-1.webp"
+ },
+ {
+  "productId": 9,
+  "category": "fragrances",
+  "oldName": "dolce-shine-eau-de",
+  "type": "images",
+  "number": 2,
+  "newFile": "dolce-shine-eau-de-2.webp"
+ },
+ {
+  "productId": 9,
+  "category": "fragrances",
+  "oldName": "dolce-shine-eau-de",
+  "type": "images",
+  "number": 3,
+  "newFile": "dolce-shine-eau-de-3.webp"
+ },
+ {
+  "productId": 9,
+  "category": "fragrances",
+  "oldName": "dolce-shine-eau-de",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "dolce-shine-eau-de.webp"
+ },
+ {
+  "productId": 10,
+  "category": "fragrances",
+  "oldName": "gucci-bloom-eau-de",
+  "type": "images",
+  "number": 1,
+  "newFile": "gucci-bloom-eau-de-1.webp"
+ },
+ {
+  "productId": 10,
+  "category": "fragrances",
+  "oldName": "gucci-bloom-eau-de",
+  "type": "images",
+  "number": 2,
+  "newFile": "gucci-bloom-eau-de-2.webp"
+ },
+ {
+  "productId": 10,
+  "category": "fragrances",
+  "oldName": "gucci-bloom-eau-de",
+  "type": "images",
+  "number": 3,
+  "newFile": "gucci-bloom-eau-de-3.webp"
+ },
+ {
+  "productId": 10,
+  "category": "fragrances",
+  "oldName": "gucci-bloom-eau-de",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "gucci-bloom-eau-de.webp"
+ },
+ {
+  "productId": 11,
+  "category": "furniture",
+  "oldName": "annibale-colombo-bed",
+  "type": "images",
+  "number": 1,
+  "newFile": "annibale-colombo-bed-1.webp"
+ },
+ {
+  "productId": 11,
+  "category": "furniture",
+  "oldName": "annibale-colombo-bed",
+  "type": "images",
+  "number": 2,
+  "newFile": "annibale-colombo-bed-2.webp"
+ },
+ {
+  "productId": 11,
+  "category": "furniture",
+  "oldName": "annibale-colombo-bed",
+  "type": "images",
+  "number": 3,
+  "newFile": "annibale-colombo-bed-3.webp"
+ },
+ {
+  "productId": 11,
+  "category": "furniture",
+  "oldName": "annibale-colombo-bed",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "annibale-colombo-bed.webp"
+ },
+ {
+  "productId": 12,
+  "category": "furniture",
+  "oldName": "annibale-colombo-sofa",
+  "type": "images",
+  "number": 1,
+  "newFile": "annibale-colombo-sofa-1.webp"
+ },
+ {
+  "productId": 12,
+  "category": "furniture",
+  "oldName": "annibale-colombo-sofa",
+  "type": "images",
+  "number": 2,
+  "newFile": "annibale-colombo-sofa-2.webp"
+ },
+ {
+  "productId": 12,
+  "category": "furniture",
+  "oldName": "annibale-colombo-sofa",
+  "type": "images",
+  "number": 3,
+  "newFile": "annibale-colombo-sofa-3.webp"
+ },
+ {
+  "productId": 12,
+  "category": "furniture",
+  "oldName": "annibale-colombo-sofa",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "annibale-colombo-sofa.webp"
+ },
+ {
+  "productId": 13,
+  "category": "furniture",
+  "oldName": "bedside-table-african-cherry",
+  "type": "images",
+  "number": 1,
+  "newFile": "bedside-table-african-cherry-1.webp"
+ },
+ {
+  "productId": 13,
+  "category": "furniture",
+  "oldName": "bedside-table-african-cherry",
+  "type": "images",
+  "number": 2,
+  "newFile": "bedside-table-african-cherry-2.webp"
+ },
+ {
+  "productId": 13,
+  "category": "furniture",
+  "oldName": "bedside-table-african-cherry",
+  "type": "images",
+  "number": 3,
+  "newFile": "bedside-table-african-cherry-3.webp"
+ },
+ {
+  "productId": 13,
+  "category": "furniture",
+  "oldName": "bedside-table-african-cherry",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "bedside-table-african-cherry.webp"
+ },
+ {
+  "productId": 14,
+  "category": "furniture",
+  "oldName": "knoll-saarinen-executive-conference-chair",
+  "type": "images",
+  "number": 1,
+  "newFile": "knoll-saarinen-executive-conference-chair-1.webp"
+ },
+ {
+  "productId": 14,
+  "category": "furniture",
+  "oldName": "knoll-saarinen-executive-conference-chair",
+  "type": "images",
+  "number": 2,
+  "newFile": "knoll-saarinen-executive-conference-chair-2.webp"
+ },
+ {
+  "productId": 14,
+  "category": "furniture",
+  "oldName": "knoll-saarinen-executive-conference-chair",
+  "type": "images",
+  "number": 3,
+  "newFile": "knoll-saarinen-executive-conference-chair-3.webp"
+ },
+ {
+  "productId": 14,
+  "category": "furniture",
+  "oldName": "knoll-saarinen-executive-conference-chair",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "knoll-saarinen-executive-conference-chair.webp"
+ },
+ {
+  "productId": 15,
+  "category": "furniture",
+  "oldName": "wooden-bathroom-sink-with-mirror",
+  "type": "images",
+  "number": 1,
+  "newFile": "wooden-bathroom-sink-with-mirror-1.webp"
+ },
+ {
+  "productId": 15,
+  "category": "furniture",
+  "oldName": "wooden-bathroom-sink-with-mirror",
+  "type": "images",
+  "number": 2,
+  "newFile": "wooden-bathroom-sink-with-mirror-2.webp"
+ },
+ {
+  "productId": 15,
+  "category": "furniture",
+  "oldName": "wooden-bathroom-sink-with-mirror",
+  "type": "images",
+  "number": 3,
+  "newFile": "wooden-bathroom-sink-with-mirror-3.webp"
+ },
+ {
+  "productId": 15,
+  "category": "furniture",
+  "oldName": "wooden-bathroom-sink-with-mirror",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "wooden-bathroom-sink-with-mirror.webp"
+ },
+ {
+  "productId": 16,
+  "category": "groceries",
+  "oldName": "apple",
+  "type": "images",
+  "number": 1,
+  "newFile": "apple-1.webp"
+ },
+ {
+  "productId": 16,
+  "category": "groceries",
+  "oldName": "apple",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "apple.webp"
+ },
+ {
+  "productId": 17,
+  "category": "groceries",
+  "oldName": "beef-steak",
+  "type": "images",
+  "number": 1,
+  "newFile": "beef-steak-1.webp"
+ },
+ {
+  "productId": 17,
+  "category": "groceries",
+  "oldName": "beef-steak",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "beef-steak.webp"
+ },
+ {
+  "productId": 18,
+  "category": "groceries",
+  "oldName": "cat-food",
+  "type": "images",
+  "number": 1,
+  "newFile": "cat-food-1.webp"
+ },
+ {
+  "productId": 18,
+  "category": "groceries",
+  "oldName": "cat-food",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "cat-food.webp"
+ },
+ {
+  "productId": 19,
+  "category": "groceries",
+  "oldName": "chicken-meat",
+  "type": "images",
+  "number": 1,
+  "newFile": "chicken-meat-1.webp"
+ },
+ {
+  "productId": 19,
+  "category": "groceries",
+  "oldName": "chicken-meat",
+  "type": "images",
+  "number": 2,
+  "newFile": "chicken-meat-2.webp"
+ },
+ {
+  "productId": 19,
+  "category": "groceries",
+  "oldName": "chicken-meat",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "chicken-meat.webp"
+ },
+ {
+  "productId": 20,
+  "category": "groceries",
+  "oldName": "cooking-oil",
+  "type": "images",
+  "number": 1,
+  "newFile": "cooking-oil-1.webp"
+ },
+ {
+  "productId": 20,
+  "category": "groceries",
+  "oldName": "cooking-oil",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "cooking-oil.webp"
+ },
+ {
+  "productId": 21,
+  "category": "groceries",
+  "oldName": "cucumber",
+  "type": "images",
+  "number": 1,
+  "newFile": "cucumber-1.webp"
+ },
+ {
+  "productId": 21,
+  "category": "groceries",
+  "oldName": "cucumber",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "cucumber.webp"
+ },
+ {
+  "productId": 22,
+  "category": "groceries",
+  "oldName": "dog-food",
+  "type": "images",
+  "number": 1,
+  "newFile": "dog-food-1.webp"
+ },
+ {
+  "productId": 22,
+  "category": "groceries",
+  "oldName": "dog-food",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "dog-food.webp"
+ },
+ {
+  "productId": 23,
+  "category": "groceries",
+  "oldName": "eggs",
+  "type": "images",
+  "number": 1,
+  "newFile": "eggs-1.webp"
+ },
+ {
+  "productId": 23,
+  "category": "groceries",
+  "oldName": "eggs",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "eggs.webp"
+ },
+ {
+  "productId": 24,
+  "category": "groceries",
+  "oldName": "fish-steak",
+  "type": "images",
+  "number": 1,
+  "newFile": "fish-steak-1.webp"
+ },
+ {
+  "productId": 24,
+  "category": "groceries",
+  "oldName": "fish-steak",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "fish-steak.webp"
+ },
+ {
+  "productId": 25,
+  "category": "groceries",
+  "oldName": "green-bell-pepper",
+  "type": "images",
+  "number": 1,
+  "newFile": "green-bell-pepper-1.webp"
+ },
+ {
+  "productId": 25,
+  "category": "groceries",
+  "oldName": "green-bell-pepper",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "green-bell-pepper.webp"
+ },
+ {
+  "productId": 26,
+  "category": "groceries",
+  "oldName": "green-chili-pepper",
+  "type": "images",
+  "number": 1,
+  "newFile": "green-chili-pepper-1.webp"
+ },
+ {
+  "productId": 26,
+  "category": "groceries",
+  "oldName": "green-chili-pepper",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "green-chili-pepper.webp"
+ },
+ {
+  "productId": 27,
+  "category": "groceries",
+  "oldName": "honey-jar",
+  "type": "images",
+  "number": 1,
+  "newFile": "honey-jar-1.webp"
+ },
+ {
+  "productId": 27,
+  "category": "groceries",
+  "oldName": "honey-jar",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "honey-jar.webp"
+ },
+ {
+  "productId": 28,
+  "category": "groceries",
+  "oldName": "ice-cream",
+  "type": "images",
+  "number": 1,
+  "newFile": "ice-cream-1.webp"
+ },
+ {
+  "productId": 28,
+  "category": "groceries",
+  "oldName": "ice-cream",
+  "type": "images",
+  "number": 2,
+  "newFile": "ice-cream-2.webp"
+ },
+ {
+  "productId": 28,
+  "category": "groceries",
+  "oldName": "ice-cream",
+  "type": "images",
+  "number": 3,
+  "newFile": "ice-cream-3.webp"
+ },
+ {
+  "productId": 28,
+  "category": "groceries",
+  "oldName": "ice-cream",
+  "type": "images",
+  "number": 4,
+  "newFile": "ice-cream-4.webp"
+ },
+ {
+  "productId": 28,
+  "category": "groceries",
+  "oldName": "ice-cream",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "ice-cream.webp"
+ },
+ {
+  "productId": 29,
+  "category": "groceries",
+  "oldName": "juice",
+  "type": "images",
+  "number": 1,
+  "newFile": "juice-1.webp"
+ },
+ {
+  "productId": 29,
+  "category": "groceries",
+  "oldName": "juice",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "juice.webp"
+ },
+ {
+  "productId": 30,
+  "category": "groceries",
+  "oldName": "kiwi",
+  "type": "images",
+  "number": 1,
+  "newFile": "kiwi-1.webp"
+ },
+ {
+  "productId": 30,
+  "category": "groceries",
+  "oldName": "kiwi",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "kiwi.webp"
+ },
+ {
+  "productId": 31,
+  "category": "groceries",
+  "oldName": "lemon",
+  "type": "images",
+  "number": 1,
+  "newFile": "lemon-1.webp"
+ },
+ {
+  "productId": 31,
+  "category": "groceries",
+  "oldName": "lemon",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "lemon.webp"
+ },
+ {
+  "productId": 32,
+  "category": "groceries",
+  "oldName": "milk",
+  "type": "images",
+  "number": 1,
+  "newFile": "milk-1.webp"
+ },
+ {
+  "productId": 32,
+  "category": "groceries",
+  "oldName": "milk",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "milk.webp"
+ },
+ {
+  "productId": 33,
+  "category": "groceries",
+  "oldName": "mulberry",
+  "type": "images",
+  "number": 1,
+  "newFile": "mulberry-1.webp"
+ },
+ {
+  "productId": 33,
+  "category": "groceries",
+  "oldName": "mulberry",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "mulberry.webp"
+ },
+ {
+  "productId": 34,
+  "category": "groceries",
+  "oldName": "nescafe-coffee",
+  "type": "images",
+  "number": 1,
+  "newFile": "nescafe-coffee-1.webp"
+ },
+ {
+  "productId": 34,
+  "category": "groceries",
+  "oldName": "nescafe-coffee",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "nescafe-coffee.webp"
+ },
+ {
+  "productId": 35,
+  "category": "groceries",
+  "oldName": "potatoes",
+  "type": "images",
+  "number": 1,
+  "newFile": "potatoes-1.webp"
+ },
+ {
+  "productId": 35,
+  "category": "groceries",
+  "oldName": "potatoes",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "potatoes.webp"
+ },
+ {
+  "productId": 36,
+  "category": "groceries",
+  "oldName": "protein-powder",
+  "type": "images",
+  "number": 1,
+  "newFile": "protein-powder-1.webp"
+ },
+ {
+  "productId": 36,
+  "category": "groceries",
+  "oldName": "protein-powder",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "protein-powder.webp"
+ },
+ {
+  "productId": 37,
+  "category": "groceries",
+  "oldName": "red-onions",
+  "type": "images",
+  "number": 1,
+  "newFile": "red-onions-1.webp"
+ },
+ {
+  "productId": 37,
+  "category": "groceries",
+  "oldName": "red-onions",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "red-onions.webp"
+ },
+ {
+  "productId": 38,
+  "category": "groceries",
+  "oldName": "rice",
+  "type": "images",
+  "number": 1,
+  "newFile": "rice-1.webp"
+ },
+ {
+  "productId": 38,
+  "category": "groceries",
+  "oldName": "rice",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "rice.webp"
+ },
+ {
+  "productId": 39,
+  "category": "groceries",
+  "oldName": "soft-drinks",
+  "type": "images",
+  "number": 1,
+  "newFile": "soft-drinks-1.webp"
+ },
+ {
+  "productId": 39,
+  "category": "groceries",
+  "oldName": "soft-drinks",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "soft-drinks.webp"
+ },
+ {
+  "productId": 40,
+  "category": "groceries",
+  "oldName": "strawberry",
+  "type": "images",
+  "number": 1,
+  "newFile": "strawberry-1.webp"
+ },
+ {
+  "productId": 40,
+  "category": "groceries",
+  "oldName": "strawberry",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "strawberry.webp"
+ },
+ {
+  "productId": 41,
+  "category": "groceries",
+  "oldName": "tissue-paper-box",
+  "type": "images",
+  "number": 1,
+  "newFile": "tissue-paper-box-1.webp"
+ },
+ {
+  "productId": 41,
+  "category": "groceries",
+  "oldName": "tissue-paper-box",
+  "type": "images",
+  "number": 2,
+  "newFile": "tissue-paper-box-2.webp"
+ },
+ {
+  "productId": 41,
+  "category": "groceries",
+  "oldName": "tissue-paper-box",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "tissue-paper-box.webp"
+ },
+ {
+  "productId": 42,
+  "category": "groceries",
+  "oldName": "water",
+  "type": "images",
+  "number": 1,
+  "newFile": "water-1.webp"
+ },
+ {
+  "productId": 42,
+  "category": "groceries",
+  "oldName": "water",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "water.webp"
+ },
+ {
+  "productId": 43,
+  "category": "home-decoration",
+  "oldName": "decoration-swing",
+  "type": "images",
+  "number": 1,
+  "newFile": "decoration-swing-1.webp"
+ },
+ {
+  "productId": 43,
+  "category": "home-decoration",
+  "oldName": "decoration-swing",
+  "type": "images",
+  "number": 2,
+  "newFile": "decoration-swing-2.webp"
+ },
+ {
+  "productId": 43,
+  "category": "home-decoration",
+  "oldName": "decoration-swing",
+  "type": "images",
+  "number": 3,
+  "newFile": "decoration-swing-3.webp"
+ },
+ {
+  "productId": 43,
+  "category": "home-decoration",
+  "oldName": "decoration-swing",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "decoration-swing.webp"
+ },
+ {
+  "productId": 44,
+  "category": "home-decoration",
+  "oldName": "family-tree-photo-frame",
+  "type": "images",
+  "number": 1,
+  "newFile": "family-tree-photo-frame-1.webp"
+ },
+ {
+  "productId": 44,
+  "category": "home-decoration",
+  "oldName": "family-tree-photo-frame",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "family-tree-photo-frame.webp"
+ },
+ {
+  "productId": 45,
+  "category": "home-decoration",
+  "oldName": "house-showpiece-plant",
+  "type": "images",
+  "number": 1,
+  "newFile": "house-showpiece-plant-1.webp"
+ },
+ {
+  "productId": 45,
+  "category": "home-decoration",
+  "oldName": "house-showpiece-plant",
+  "type": "images",
+  "number": 2,
+  "newFile": "house-showpiece-plant-2.webp"
+ },
+ {
+  "productId": 45,
+  "category": "home-decoration",
+  "oldName": "house-showpiece-plant",
+  "type": "images",
+  "number": 3,
+  "newFile": "house-showpiece-plant-3.webp"
+ },
+ {
+  "productId": 45,
+  "category": "home-decoration",
+  "oldName": "house-showpiece-plant",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "house-showpiece-plant.webp"
+ },
+ {
+  "productId": 46,
+  "category": "home-decoration",
+  "oldName": "plant-pot",
+  "type": "images",
+  "number": 1,
+  "newFile": "plant-pot-1.webp"
+ },
+ {
+  "productId": 46,
+  "category": "home-decoration",
+  "oldName": "plant-pot",
+  "type": "images",
+  "number": 2,
+  "newFile": "plant-pot-2.webp"
+ },
+ {
+  "productId": 46,
+  "category": "home-decoration",
+  "oldName": "plant-pot",
+  "type": "images",
+  "number": 3,
+  "newFile": "plant-pot-3.webp"
+ },
+ {
+  "productId": 46,
+  "category": "home-decoration",
+  "oldName": "plant-pot",
+  "type": "images",
+  "number": 4,
+  "newFile": "plant-pot-4.webp"
+ },
+ {
+  "productId": 46,
+  "category": "home-decoration",
+  "oldName": "plant-pot",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "plant-pot.webp"
+ },
+ {
+  "productId": 47,
+  "category": "home-decoration",
+  "oldName": "table-lamp",
+  "type": "images",
+  "number": 1,
+  "newFile": "table-lamp-1.webp"
+ },
+ {
+  "productId": 47,
+  "category": "home-decoration",
+  "oldName": "table-lamp",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "table-lamp.webp"
+ },
+ {
+  "productId": 48,
+  "category": "kitchen-accessories",
+  "oldName": "bamboo-spatula",
+  "type": "images",
+  "number": 1,
+  "newFile": "bamboo-spatula-1.webp"
+ },
+ {
+  "productId": 48,
+  "category": "kitchen-accessories",
+  "oldName": "bamboo-spatula",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "bamboo-spatula.webp"
+ },
+ {
+  "productId": 49,
+  "category": "kitchen-accessories",
+  "oldName": "black-aluminium-cup",
+  "type": "images",
+  "number": 1,
+  "newFile": "black-aluminium-cup-1.webp"
+ },
+ {
+  "productId": 49,
+  "category": "kitchen-accessories",
+  "oldName": "black-aluminium-cup",
+  "type": "images",
+  "number": 2,
+  "newFile": "black-aluminium-cup-2.webp"
+ },
+ {
+  "productId": 49,
+  "category": "kitchen-accessories",
+  "oldName": "black-aluminium-cup",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "black-aluminium-cup.webp"
+ },
+ {
+  "productId": 50,
+  "category": "kitchen-accessories",
+  "oldName": "black-whisk",
+  "type": "images",
+  "number": 1,
+  "newFile": "black-whisk-1.webp"
+ },
+ {
+  "productId": 50,
+  "category": "kitchen-accessories",
+  "oldName": "black-whisk",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "black-whisk.webp"
+ },
+ {
+  "productId": 51,
+  "category": "kitchen-accessories",
+  "oldName": "boxed-blender",
+  "type": "images",
+  "number": 1,
+  "newFile": "boxed-blender-1.webp"
+ },
+ {
+  "productId": 51,
+  "category": "kitchen-accessories",
+  "oldName": "boxed-blender",
+  "type": "images",
+  "number": 2,
+  "newFile": "boxed-blender-2.webp"
+ },
+ {
+  "productId": 51,
+  "category": "kitchen-accessories",
+  "oldName": "boxed-blender",
+  "type": "images",
+  "number": 3,
+  "newFile": "boxed-blender-3.webp"
+ },
+ {
+  "productId": 51,
+  "category": "kitchen-accessories",
+  "oldName": "boxed-blender",
+  "type": "images",
+  "number": 4,
+  "newFile": "boxed-blender-4.webp"
+ },
+ {
+  "productId": 51,
+  "category": "kitchen-accessories",
+  "oldName": "boxed-blender",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "boxed-blender.webp"
+ },
+ {
+  "productId": 52,
+  "category": "kitchen-accessories",
+  "oldName": "carbon-steel-wok",
+  "type": "images",
+  "number": 1,
+  "newFile": "carbon-steel-wok-1.webp"
+ },
+ {
+  "productId": 52,
+  "category": "kitchen-accessories",
+  "oldName": "carbon-steel-wok",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "carbon-steel-wok.webp"
+ },
+ {
+  "productId": 53,
+  "category": "kitchen-accessories",
+  "oldName": "chopping-board",
+  "type": "images",
+  "number": 1,
+  "newFile": "chopping-board-1.webp"
+ },
+ {
+  "productId": 53,
+  "category": "kitchen-accessories",
+  "oldName": "chopping-board",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "chopping-board.webp"
+ },
+ {
+  "productId": 54,
+  "category": "kitchen-accessories",
+  "oldName": "citrus-squeezer-yellow",
+  "type": "images",
+  "number": 1,
+  "newFile": "citrus-squeezer-yellow-1.webp"
+ },
+ {
+  "productId": 54,
+  "category": "kitchen-accessories",
+  "oldName": "citrus-squeezer-yellow",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "citrus-squeezer-yellow.webp"
+ },
+ {
+  "productId": 55,
+  "category": "kitchen-accessories",
+  "oldName": "egg-slicer",
+  "type": "images",
+  "number": 1,
+  "newFile": "egg-slicer-1.webp"
+ },
+ {
+  "productId": 55,
+  "category": "kitchen-accessories",
+  "oldName": "egg-slicer",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "egg-slicer.webp"
+ },
+ {
+  "productId": 56,
+  "category": "kitchen-accessories",
+  "oldName": "electric-stove",
+  "type": "images",
+  "number": 1,
+  "newFile": "electric-stove-1.webp"
+ },
+ {
+  "productId": 56,
+  "category": "kitchen-accessories",
+  "oldName": "electric-stove",
+  "type": "images",
+  "number": 2,
+  "newFile": "electric-stove-2.webp"
+ },
+ {
+  "productId": 56,
+  "category": "kitchen-accessories",
+  "oldName": "electric-stove",
+  "type": "images",
+  "number": 3,
+  "newFile": "electric-stove-3.webp"
+ },
+ {
+  "productId": 56,
+  "category": "kitchen-accessories",
+  "oldName": "electric-stove",
+  "type": "images",
+  "number": 4,
+  "newFile": "electric-stove-4.webp"
+ },
+ {
+  "productId": 56,
+  "category": "kitchen-accessories",
+  "oldName": "electric-stove",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "electric-stove.webp"
+ },
+ {
+  "productId": 57,
+  "category": "kitchen-accessories",
+  "oldName": "fine-mesh-strainer",
+  "type": "images",
+  "number": 1,
+  "newFile": "fine-mesh-strainer-1.webp"
+ },
+ {
+  "productId": 57,
+  "category": "kitchen-accessories",
+  "oldName": "fine-mesh-strainer",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "fine-mesh-strainer.webp"
+ },
+ {
+  "productId": 58,
+  "category": "kitchen-accessories",
+  "oldName": "fork",
+  "type": "images",
+  "number": 1,
+  "newFile": "fork-1.webp"
+ },
+ {
+  "productId": 58,
+  "category": "kitchen-accessories",
+  "oldName": "fork",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "fork.webp"
+ },
+ {
+  "productId": 59,
+  "category": "kitchen-accessories",
+  "oldName": "glass",
+  "type": "images",
+  "number": 1,
+  "newFile": "glass-1.webp"
+ },
+ {
+  "productId": 59,
+  "category": "kitchen-accessories",
+  "oldName": "glass",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "glass.webp"
+ },
+ {
+  "productId": 60,
+  "category": "kitchen-accessories",
+  "oldName": "grater-black",
+  "type": "images",
+  "number": 1,
+  "newFile": "grater-black-1.webp"
+ },
+ {
+  "productId": 60,
+  "category": "kitchen-accessories",
+  "oldName": "grater-black",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "grater-black.webp"
+ },
+ {
+  "productId": 61,
+  "category": "kitchen-accessories",
+  "oldName": "hand-blender",
+  "type": "images",
+  "number": 1,
+  "newFile": "hand-blender-1.webp"
+ },
+ {
+  "productId": 61,
+  "category": "kitchen-accessories",
+  "oldName": "hand-blender",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "hand-blender.webp"
+ },
+ {
+  "productId": 62,
+  "category": "kitchen-accessories",
+  "oldName": "ice-cube-tray",
+  "type": "images",
+  "number": 1,
+  "newFile": "ice-cube-tray-1.webp"
+ },
+ {
+  "productId": 62,
+  "category": "kitchen-accessories",
+  "oldName": "ice-cube-tray",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "ice-cube-tray.webp"
+ },
+ {
+  "productId": 63,
+  "category": "kitchen-accessories",
+  "oldName": "kitchen-sieve",
+  "type": "images",
+  "number": 1,
+  "newFile": "kitchen-sieve-1.webp"
+ },
+ {
+  "productId": 63,
+  "category": "kitchen-accessories",
+  "oldName": "kitchen-sieve",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "kitchen-sieve.webp"
+ },
+ {
+  "productId": 64,
+  "category": "kitchen-accessories",
+  "oldName": "knife",
+  "type": "images",
+  "number": 1,
+  "newFile": "knife-1.webp"
+ },
+ {
+  "productId": 64,
+  "category": "kitchen-accessories",
+  "oldName": "knife",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "knife.webp"
+ },
+ {
+  "productId": 65,
+  "category": "kitchen-accessories",
+  "oldName": "lunch-box",
+  "type": "images",
+  "number": 1,
+  "newFile": "lunch-box-1.webp"
+ },
+ {
+  "productId": 65,
+  "category": "kitchen-accessories",
+  "oldName": "lunch-box",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "lunch-box.webp"
+ },
+ {
+  "productId": 66,
+  "category": "kitchen-accessories",
+  "oldName": "microwave-oven",
+  "type": "images",
+  "number": 1,
+  "newFile": "microwave-oven-1.webp"
+ },
+ {
+  "productId": 66,
+  "category": "kitchen-accessories",
+  "oldName": "microwave-oven",
+  "type": "images",
+  "number": 2,
+  "newFile": "microwave-oven-2.webp"
+ },
+ {
+  "productId": 66,
+  "category": "kitchen-accessories",
+  "oldName": "microwave-oven",
+  "type": "images",
+  "number": 3,
+  "newFile": "microwave-oven-3.webp"
+ },
+ {
+  "productId": 66,
+  "category": "kitchen-accessories",
+  "oldName": "microwave-oven",
+  "type": "images",
+  "number": 4,
+  "newFile": "microwave-oven-4.webp"
+ },
+ {
+  "productId": 66,
+  "category": "kitchen-accessories",
+  "oldName": "microwave-oven",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "microwave-oven.webp"
+ },
+ {
+  "productId": 67,
+  "category": "kitchen-accessories",
+  "oldName": "mug-tree-stand",
+  "type": "images",
+  "number": 1,
+  "newFile": "mug-tree-stand-1.webp"
+ },
+ {
+  "productId": 67,
+  "category": "kitchen-accessories",
+  "oldName": "mug-tree-stand",
+  "type": "images",
+  "number": 2,
+  "newFile": "mug-tree-stand-2.webp"
+ },
+ {
+  "productId": 67,
+  "category": "kitchen-accessories",
+  "oldName": "mug-tree-stand",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "mug-tree-stand.webp"
+ },
+ {
+  "productId": 68,
+  "category": "kitchen-accessories",
+  "oldName": "pan",
+  "type": "images",
+  "number": 1,
+  "newFile": "pan-1.webp"
+ },
+ {
+  "productId": 68,
+  "category": "kitchen-accessories",
+  "oldName": "pan",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "pan.webp"
+ },
+ {
+  "productId": 69,
+  "category": "kitchen-accessories",
+  "oldName": "plate",
+  "type": "images",
+  "number": 1,
+  "newFile": "plate-1.webp"
+ },
+ {
+  "productId": 69,
+  "category": "kitchen-accessories",
+  "oldName": "plate",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "plate.webp"
+ },
+ {
+  "productId": 70,
+  "category": "kitchen-accessories",
+  "oldName": "red-tongs",
+  "type": "images",
+  "number": 1,
+  "newFile": "red-tongs-1.webp"
+ },
+ {
+  "productId": 70,
+  "category": "kitchen-accessories",
+  "oldName": "red-tongs",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "red-tongs.webp"
+ },
+ {
+  "productId": 71,
+  "category": "kitchen-accessories",
+  "oldName": "silver-pot-with-glass-cap",
+  "type": "images",
+  "number": 1,
+  "newFile": "silver-pot-with-glass-cap-1.webp"
+ },
+ {
+  "productId": 71,
+  "category": "kitchen-accessories",
+  "oldName": "silver-pot-with-glass-cap",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "silver-pot-with-glass-cap.webp"
+ },
+ {
+  "productId": 72,
+  "category": "kitchen-accessories",
+  "oldName": "slotted-turner",
+  "type": "images",
+  "number": 1,
+  "newFile": "slotted-turner-1.webp"
+ },
+ {
+  "productId": 72,
+  "category": "kitchen-accessories",
+  "oldName": "slotted-turner",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "slotted-turner.webp"
+ },
+ {
+  "productId": 73,
+  "category": "kitchen-accessories",
+  "oldName": "spice-rack",
+  "type": "images",
+  "number": 1,
+  "newFile": "spice-rack-1.webp"
+ },
+ {
+  "productId": 73,
+  "category": "kitchen-accessories",
+  "oldName": "spice-rack",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "spice-rack.webp"
+ },
+ {
+  "productId": 74,
+  "category": "kitchen-accessories",
+  "oldName": "spoon",
+  "type": "images",
+  "number": 1,
+  "newFile": "spoon-1.webp"
+ },
+ {
+  "productId": 74,
+  "category": "kitchen-accessories",
+  "oldName": "spoon",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "spoon.webp"
+ },
+ {
+  "productId": 75,
+  "category": "kitchen-accessories",
+  "oldName": "tray",
+  "type": "images",
+  "number": 1,
+  "newFile": "tray-1.webp"
+ },
+ {
+  "productId": 75,
+  "category": "kitchen-accessories",
+  "oldName": "tray",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "tray.webp"
+ },
+ {
+  "productId": 76,
+  "category": "kitchen-accessories",
+  "oldName": "wooden-rolling-pin",
+  "type": "images",
+  "number": 1,
+  "newFile": "wooden-rolling-pin-1.webp"
+ },
+ {
+  "productId": 76,
+  "category": "kitchen-accessories",
+  "oldName": "wooden-rolling-pin",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "wooden-rolling-pin.webp"
+ },
+ {
+  "productId": 77,
+  "category": "kitchen-accessories",
+  "oldName": "yellow-peeler",
+  "type": "images",
+  "number": 1,
+  "newFile": "yellow-peeler-1.webp"
+ },
+ {
+  "productId": 77,
+  "category": "kitchen-accessories",
+  "oldName": "yellow-peeler",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "yellow-peeler.webp"
+ },
+ {
+  "productId": 78,
+  "category": "laptops",
+  "oldName": "apple-macbook-pro-14-inch-space-grey",
+  "type": "images",
+  "number": 1,
+  "newFile": "apple-macbook-pro-14-inch-space-grey-1.webp"
+ },
+ {
+  "productId": 78,
+  "category": "laptops",
+  "oldName": "apple-macbook-pro-14-inch-space-grey",
+  "type": "images",
+  "number": 2,
+  "newFile": "apple-macbook-pro-14-inch-space-grey-2.webp"
+ },
+ {
+  "productId": 78,
+  "category": "laptops",
+  "oldName": "apple-macbook-pro-14-inch-space-grey",
+  "type": "images",
+  "number": 3,
+  "newFile": "apple-macbook-pro-14-inch-space-grey-3.webp"
+ },
+ {
+  "productId": 78,
+  "category": "laptops",
+  "oldName": "apple-macbook-pro-14-inch-space-grey",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "apple-macbook-pro-14-inch-space-grey.webp"
+ },
+ {
+  "productId": 79,
+  "category": "laptops",
+  "oldName": "asus-zenbook-pro-dual-screen-laptop",
+  "type": "images",
+  "number": 1,
+  "newFile": "asus-zenbook-pro-dual-screen-laptop-1.webp"
+ },
+ {
+  "productId": 79,
+  "category": "laptops",
+  "oldName": "asus-zenbook-pro-dual-screen-laptop",
+  "type": "images",
+  "number": 2,
+  "newFile": "asus-zenbook-pro-dual-screen-laptop-2.webp"
+ },
+ {
+  "productId": 79,
+  "category": "laptops",
+  "oldName": "asus-zenbook-pro-dual-screen-laptop",
+  "type": "images",
+  "number": 3,
+  "newFile": "asus-zenbook-pro-dual-screen-laptop-3.webp"
+ },
+ {
+  "productId": 79,
+  "category": "laptops",
+  "oldName": "asus-zenbook-pro-dual-screen-laptop",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "asus-zenbook-pro-dual-screen-laptop.webp"
+ },
+ {
+  "productId": 80,
+  "category": "laptops",
+  "oldName": "huawei-matebook-x-pro",
+  "type": "images",
+  "number": 1,
+  "newFile": "huawei-matebook-x-pro-1.webp"
+ },
+ {
+  "productId": 80,
+  "category": "laptops",
+  "oldName": "huawei-matebook-x-pro",
+  "type": "images",
+  "number": 2,
+  "newFile": "huawei-matebook-x-pro-2.webp"
+ },
+ {
+  "productId": 80,
+  "category": "laptops",
+  "oldName": "huawei-matebook-x-pro",
+  "type": "images",
+  "number": 3,
+  "newFile": "huawei-matebook-x-pro-3.webp"
+ },
+ {
+  "productId": 80,
+  "category": "laptops",
+  "oldName": "huawei-matebook-x-pro",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "huawei-matebook-x-pro.webp"
+ },
+ {
+  "productId": 81,
+  "category": "laptops",
+  "oldName": "lenovo-yoga-920",
+  "type": "images",
+  "number": 1,
+  "newFile": "lenovo-yoga-920-1.webp"
+ },
+ {
+  "productId": 81,
+  "category": "laptops",
+  "oldName": "lenovo-yoga-920",
+  "type": "images",
+  "number": 2,
+  "newFile": "lenovo-yoga-920-2.webp"
+ },
+ {
+  "productId": 81,
+  "category": "laptops",
+  "oldName": "lenovo-yoga-920",
+  "type": "images",
+  "number": 3,
+  "newFile": "lenovo-yoga-920-3.webp"
+ },
+ {
+  "productId": 81,
+  "category": "laptops",
+  "oldName": "lenovo-yoga-920",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "lenovo-yoga-920.webp"
+ },
+ {
+  "productId": 82,
+  "category": "laptops",
+  "oldName": "new-dell-xps-13-9300-laptop",
+  "type": "images",
+  "number": 1,
+  "newFile": "new-dell-xps-13-9300-laptop-1.webp"
+ },
+ {
+  "productId": 82,
+  "category": "laptops",
+  "oldName": "new-dell-xps-13-9300-laptop",
+  "type": "images",
+  "number": 2,
+  "newFile": "new-dell-xps-13-9300-laptop-2.webp"
+ },
+ {
+  "productId": 82,
+  "category": "laptops",
+  "oldName": "new-dell-xps-13-9300-laptop",
+  "type": "images",
+  "number": 3,
+  "newFile": "new-dell-xps-13-9300-laptop-3.webp"
+ },
+ {
+  "productId": 82,
+  "category": "laptops",
+  "oldName": "new-dell-xps-13-9300-laptop",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "new-dell-xps-13-9300-laptop.webp"
+ },
+ {
+  "productId": 83,
+  "category": "mens-shirts",
+  "oldName": "blue-&-black-check-shirt",
+  "type": "images",
+  "number": 1,
+  "newFile": "blue-and-black-check-shirt-1.webp"
+ },
+ {
+  "productId": 83,
+  "category": "mens-shirts",
+  "oldName": "blue-&-black-check-shirt",
+  "type": "images",
+  "number": 2,
+  "newFile": "blue-and-black-check-shirt-2.webp"
+ },
+ {
+  "productId": 83,
+  "category": "mens-shirts",
+  "oldName": "blue-&-black-check-shirt",
+  "type": "images",
+  "number": 3,
+  "newFile": "blue-and-black-check-shirt-3.webp"
+ },
+ {
+  "productId": 83,
+  "category": "mens-shirts",
+  "oldName": "blue-&-black-check-shirt",
+  "type": "images",
+  "number": 4,
+  "newFile": "blue-and-black-check-shirt-4.webp"
+ },
+ {
+  "productId": 83,
+  "category": "mens-shirts",
+  "oldName": "blue-&-black-check-shirt",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "blue-and-black-check-shirt.webp"
+ },
+ {
+  "productId": 84,
+  "category": "mens-shirts",
+  "oldName": "gigabyte-aorus-men-tshirt",
+  "type": "images",
+  "number": 1,
+  "newFile": "gigabyte-aorus-men-tshirt-1.webp"
+ },
+ {
+  "productId": 84,
+  "category": "mens-shirts",
+  "oldName": "gigabyte-aorus-men-tshirt",
+  "type": "images",
+  "number": 2,
+  "newFile": "gigabyte-aorus-men-tshirt-2.webp"
+ },
+ {
+  "productId": 84,
+  "category": "mens-shirts",
+  "oldName": "gigabyte-aorus-men-tshirt",
+  "type": "images",
+  "number": 3,
+  "newFile": "gigabyte-aorus-men-tshirt-3.webp"
+ },
+ {
+  "productId": 84,
+  "category": "mens-shirts",
+  "oldName": "gigabyte-aorus-men-tshirt",
+  "type": "images",
+  "number": 4,
+  "newFile": "gigabyte-aorus-men-tshirt-4.webp"
+ },
+ {
+  "productId": 84,
+  "category": "mens-shirts",
+  "oldName": "gigabyte-aorus-men-tshirt",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "gigabyte-aorus-men-tshirt.webp"
+ },
+ {
+  "productId": 85,
+  "category": "mens-shirts",
+  "oldName": "man-plaid-shirt",
+  "type": "images",
+  "number": 1,
+  "newFile": "man-plaid-shirt-1.webp"
+ },
+ {
+  "productId": 85,
+  "category": "mens-shirts",
+  "oldName": "man-plaid-shirt",
+  "type": "images",
+  "number": 2,
+  "newFile": "man-plaid-shirt-2.webp"
+ },
+ {
+  "productId": 85,
+  "category": "mens-shirts",
+  "oldName": "man-plaid-shirt",
+  "type": "images",
+  "number": 3,
+  "newFile": "man-plaid-shirt-3.webp"
+ },
+ {
+  "productId": 85,
+  "category": "mens-shirts",
+  "oldName": "man-plaid-shirt",
+  "type": "images",
+  "number": 4,
+  "newFile": "man-plaid-shirt-4.webp"
+ },
+ {
+  "productId": 85,
+  "category": "mens-shirts",
+  "oldName": "man-plaid-shirt",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "man-plaid-shirt.webp"
+ },
+ {
+  "productId": 86,
+  "category": "mens-shirts",
+  "oldName": "man-short-sleeve-shirt",
+  "type": "images",
+  "number": 1,
+  "newFile": "man-short-sleeve-shirt-1.webp"
+ },
+ {
+  "productId": 86,
+  "category": "mens-shirts",
+  "oldName": "man-short-sleeve-shirt",
+  "type": "images",
+  "number": 2,
+  "newFile": "man-short-sleeve-shirt-2.webp"
+ },
+ {
+  "productId": 86,
+  "category": "mens-shirts",
+  "oldName": "man-short-sleeve-shirt",
+  "type": "images",
+  "number": 3,
+  "newFile": "man-short-sleeve-shirt-3.webp"
+ },
+ {
+  "productId": 86,
+  "category": "mens-shirts",
+  "oldName": "man-short-sleeve-shirt",
+  "type": "images",
+  "number": 4,
+  "newFile": "man-short-sleeve-shirt-4.webp"
+ },
+ {
+  "productId": 86,
+  "category": "mens-shirts",
+  "oldName": "man-short-sleeve-shirt",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "man-short-sleeve-shirt.webp"
+ },
+ {
+  "productId": 87,
+  "category": "mens-shirts",
+  "oldName": "men-check-shirt",
+  "type": "images",
+  "number": 1,
+  "newFile": "men-check-shirt-1.webp"
+ },
+ {
+  "productId": 87,
+  "category": "mens-shirts",
+  "oldName": "men-check-shirt",
+  "type": "images",
+  "number": 2,
+  "newFile": "men-check-shirt-2.webp"
+ },
+ {
+  "productId": 87,
+  "category": "mens-shirts",
+  "oldName": "men-check-shirt",
+  "type": "images",
+  "number": 3,
+  "newFile": "men-check-shirt-3.webp"
+ },
+ {
+  "productId": 87,
+  "category": "mens-shirts",
+  "oldName": "men-check-shirt",
+  "type": "images",
+  "number": 4,
+  "newFile": "men-check-shirt-4.webp"
+ },
+ {
+  "productId": 87,
+  "category": "mens-shirts",
+  "oldName": "men-check-shirt",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "men-check-shirt.webp"
+ },
+ {
+  "productId": 88,
+  "category": "mens-shoes",
+  "oldName": "nike-air-jordan-1-red-and-black",
+  "type": "images",
+  "number": 1,
+  "newFile": "nike-air-jordan-1-red-and-black-1.webp"
+ },
+ {
+  "productId": 88,
+  "category": "mens-shoes",
+  "oldName": "nike-air-jordan-1-red-and-black",
+  "type": "images",
+  "number": 2,
+  "newFile": "nike-air-jordan-1-red-and-black-2.webp"
+ },
+ {
+  "productId": 88,
+  "category": "mens-shoes",
+  "oldName": "nike-air-jordan-1-red-and-black",
+  "type": "images",
+  "number": 3,
+  "newFile": "nike-air-jordan-1-red-and-black-3.webp"
+ },
+ {
+  "productId": 88,
+  "category": "mens-shoes",
+  "oldName": "nike-air-jordan-1-red-and-black",
+  "type": "images",
+  "number": 4,
+  "newFile": "nike-air-jordan-1-red-and-black-4.webp"
+ },
+ {
+  "productId": 88,
+  "category": "mens-shoes",
+  "oldName": "nike-air-jordan-1-red-and-black",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "nike-air-jordan-1-red-and-black.webp"
+ },
+ {
+  "productId": 89,
+  "category": "mens-shoes",
+  "oldName": "nike-baseball-cleats",
+  "type": "images",
+  "number": 1,
+  "newFile": "nike-baseball-cleats-1.webp"
+ },
+ {
+  "productId": 89,
+  "category": "mens-shoes",
+  "oldName": "nike-baseball-cleats",
+  "type": "images",
+  "number": 2,
+  "newFile": "nike-baseball-cleats-2.webp"
+ },
+ {
+  "productId": 89,
+  "category": "mens-shoes",
+  "oldName": "nike-baseball-cleats",
+  "type": "images",
+  "number": 3,
+  "newFile": "nike-baseball-cleats-3.webp"
+ },
+ {
+  "productId": 89,
+  "category": "mens-shoes",
+  "oldName": "nike-baseball-cleats",
+  "type": "images",
+  "number": 4,
+  "newFile": "nike-baseball-cleats-4.webp"
+ },
+ {
+  "productId": 89,
+  "category": "mens-shoes",
+  "oldName": "nike-baseball-cleats",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "nike-baseball-cleats.webp"
+ },
+ {
+  "productId": 90,
+  "category": "mens-shoes",
+  "oldName": "puma-future-rider-trainers",
+  "type": "images",
+  "number": 1,
+  "newFile": "puma-future-rider-trainers-1.webp"
+ },
+ {
+  "productId": 90,
+  "category": "mens-shoes",
+  "oldName": "puma-future-rider-trainers",
+  "type": "images",
+  "number": 2,
+  "newFile": "puma-future-rider-trainers-2.webp"
+ },
+ {
+  "productId": 90,
+  "category": "mens-shoes",
+  "oldName": "puma-future-rider-trainers",
+  "type": "images",
+  "number": 3,
+  "newFile": "puma-future-rider-trainers-3.webp"
+ },
+ {
+  "productId": 90,
+  "category": "mens-shoes",
+  "oldName": "puma-future-rider-trainers",
+  "type": "images",
+  "number": 4,
+  "newFile": "puma-future-rider-trainers-4.webp"
+ },
+ {
+  "productId": 90,
+  "category": "mens-shoes",
+  "oldName": "puma-future-rider-trainers",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "puma-future-rider-trainers.webp"
+ },
+ {
+  "productId": 91,
+  "category": "mens-shoes",
+  "oldName": "sports-sneakers-off-white-&-red",
+  "type": "images",
+  "number": 1,
+  "newFile": "sports-sneakers-off-white-and-red-1.webp"
+ },
+ {
+  "productId": 91,
+  "category": "mens-shoes",
+  "oldName": "sports-sneakers-off-white-&-red",
+  "type": "images",
+  "number": 2,
+  "newFile": "sports-sneakers-off-white-and-red-2.webp"
+ },
+ {
+  "productId": 91,
+  "category": "mens-shoes",
+  "oldName": "sports-sneakers-off-white-&-red",
+  "type": "images",
+  "number": 3,
+  "newFile": "sports-sneakers-off-white-and-red-3.webp"
+ },
+ {
+  "productId": 91,
+  "category": "mens-shoes",
+  "oldName": "sports-sneakers-off-white-&-red",
+  "type": "images",
+  "number": 4,
+  "newFile": "sports-sneakers-off-white-and-red-4.webp"
+ },
+ {
+  "productId": 91,
+  "category": "mens-shoes",
+  "oldName": "sports-sneakers-off-white-&-red",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "sports-sneakers-off-white-and-red.webp"
+ },
+ {
+  "productId": 92,
+  "category": "mens-shoes",
+  "oldName": "sports-sneakers-off-white-red",
+  "type": "images",
+  "number": 1,
+  "newFile": "sports-sneakers-off-white-red-1.webp"
+ },
+ {
+  "productId": 92,
+  "category": "mens-shoes",
+  "oldName": "sports-sneakers-off-white-red",
+  "type": "images",
+  "number": 2,
+  "newFile": "sports-sneakers-off-white-red-2.webp"
+ },
+ {
+  "productId": 92,
+  "category": "mens-shoes",
+  "oldName": "sports-sneakers-off-white-red",
+  "type": "images",
+  "number": 3,
+  "newFile": "sports-sneakers-off-white-red-3.webp"
+ },
+ {
+  "productId": 92,
+  "category": "mens-shoes",
+  "oldName": "sports-sneakers-off-white-red",
+  "type": "images",
+  "number": 4,
+  "newFile": "sports-sneakers-off-white-red-4.webp"
+ },
+ {
+  "productId": 92,
+  "category": "mens-shoes",
+  "oldName": "sports-sneakers-off-white-red",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "sports-sneakers-off-white-red.webp"
+ },
+ {
+  "productId": 93,
+  "category": "mens-watches",
+  "oldName": "brown-leather-belt-watch",
+  "type": "images",
+  "number": 1,
+  "newFile": "brown-leather-belt-watch-1.webp"
+ },
+ {
+  "productId": 93,
+  "category": "mens-watches",
+  "oldName": "brown-leather-belt-watch",
+  "type": "images",
+  "number": 2,
+  "newFile": "brown-leather-belt-watch-2.webp"
+ },
+ {
+  "productId": 93,
+  "category": "mens-watches",
+  "oldName": "brown-leather-belt-watch",
+  "type": "images",
+  "number": 3,
+  "newFile": "brown-leather-belt-watch-3.webp"
+ },
+ {
+  "productId": 93,
+  "category": "mens-watches",
+  "oldName": "brown-leather-belt-watch",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "brown-leather-belt-watch.webp"
+ },
+ {
+  "productId": 94,
+  "category": "mens-watches",
+  "oldName": "longines-master-collection",
+  "type": "images",
+  "number": 1,
+  "newFile": "longines-master-collection-1.webp"
+ },
+ {
+  "productId": 94,
+  "category": "mens-watches",
+  "oldName": "longines-master-collection",
+  "type": "images",
+  "number": 2,
+  "newFile": "longines-master-collection-2.webp"
+ },
+ {
+  "productId": 94,
+  "category": "mens-watches",
+  "oldName": "longines-master-collection",
+  "type": "images",
+  "number": 3,
+  "newFile": "longines-master-collection-3.webp"
+ },
+ {
+  "productId": 94,
+  "category": "mens-watches",
+  "oldName": "longines-master-collection",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "longines-master-collection.webp"
+ },
+ {
+  "productId": 95,
+  "category": "mens-watches",
+  "oldName": "rolex-cellini-date-black-dial",
+  "type": "images",
+  "number": 1,
+  "newFile": "rolex-cellini-date-black-dial-1.webp"
+ },
+ {
+  "productId": 95,
+  "category": "mens-watches",
+  "oldName": "rolex-cellini-date-black-dial",
+  "type": "images",
+  "number": 2,
+  "newFile": "rolex-cellini-date-black-dial-2.webp"
+ },
+ {
+  "productId": 95,
+  "category": "mens-watches",
+  "oldName": "rolex-cellini-date-black-dial",
+  "type": "images",
+  "number": 3,
+  "newFile": "rolex-cellini-date-black-dial-3.webp"
+ },
+ {
+  "productId": 95,
+  "category": "mens-watches",
+  "oldName": "rolex-cellini-date-black-dial",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "rolex-cellini-date-black-dial.webp"
+ },
+ {
+  "productId": 96,
+  "category": "mens-watches",
+  "oldName": "rolex-cellini-moonphase",
+  "type": "images",
+  "number": 1,
+  "newFile": "rolex-cellini-moonphase-1.webp"
+ },
+ {
+  "productId": 96,
+  "category": "mens-watches",
+  "oldName": "rolex-cellini-moonphase",
+  "type": "images",
+  "number": 2,
+  "newFile": "rolex-cellini-moonphase-2.webp"
+ },
+ {
+  "productId": 96,
+  "category": "mens-watches",
+  "oldName": "rolex-cellini-moonphase",
+  "type": "images",
+  "number": 3,
+  "newFile": "rolex-cellini-moonphase-3.webp"
+ },
+ {
+  "productId": 96,
+  "category": "mens-watches",
+  "oldName": "rolex-cellini-moonphase",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "rolex-cellini-moonphase.webp"
+ },
+ {
+  "productId": 97,
+  "category": "mens-watches",
+  "oldName": "rolex-datejust",
+  "type": "images",
+  "number": 1,
+  "newFile": "rolex-datejust-1.webp"
+ },
+ {
+  "productId": 97,
+  "category": "mens-watches",
+  "oldName": "rolex-datejust",
+  "type": "images",
+  "number": 2,
+  "newFile": "rolex-datejust-2.webp"
+ },
+ {
+  "productId": 97,
+  "category": "mens-watches",
+  "oldName": "rolex-datejust",
+  "type": "images",
+  "number": 3,
+  "newFile": "rolex-datejust-3.webp"
+ },
+ {
+  "productId": 97,
+  "category": "mens-watches",
+  "oldName": "rolex-datejust",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "rolex-datejust.webp"
+ },
+ {
+  "productId": 98,
+  "category": "mens-watches",
+  "oldName": "rolex-submariner-watch",
+  "type": "images",
+  "number": 1,
+  "newFile": "rolex-submariner-watch-1.webp"
+ },
+ {
+  "productId": 98,
+  "category": "mens-watches",
+  "oldName": "rolex-submariner-watch",
+  "type": "images",
+  "number": 2,
+  "newFile": "rolex-submariner-watch-2.webp"
+ },
+ {
+  "productId": 98,
+  "category": "mens-watches",
+  "oldName": "rolex-submariner-watch",
+  "type": "images",
+  "number": 3,
+  "newFile": "rolex-submariner-watch-3.webp"
+ },
+ {
+  "productId": 98,
+  "category": "mens-watches",
+  "oldName": "rolex-submariner-watch",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "rolex-submariner-watch.webp"
+ },
+ {
+  "productId": 99,
+  "category": "mobile-accessories",
+  "oldName": "amazon-echo-plus",
+  "type": "images",
+  "number": 1,
+  "newFile": "amazon-echo-plus-1.webp"
+ },
+ {
+  "productId": 99,
+  "category": "mobile-accessories",
+  "oldName": "amazon-echo-plus",
+  "type": "images",
+  "number": 2,
+  "newFile": "amazon-echo-plus-2.webp"
+ },
+ {
+  "productId": 99,
+  "category": "mobile-accessories",
+  "oldName": "amazon-echo-plus",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "amazon-echo-plus.webp"
+ },
+ {
+  "productId": 100,
+  "category": "mobile-accessories",
+  "oldName": "apple-airpods",
+  "type": "images",
+  "number": 1,
+  "newFile": "apple-airpods-1.webp"
+ },
+ {
+  "productId": 100,
+  "category": "mobile-accessories",
+  "oldName": "apple-airpods",
+  "type": "images",
+  "number": 2,
+  "newFile": "apple-airpods-2.webp"
+ },
+ {
+  "productId": 100,
+  "category": "mobile-accessories",
+  "oldName": "apple-airpods",
+  "type": "images",
+  "number": 3,
+  "newFile": "apple-airpods-3.webp"
+ },
+ {
+  "productId": 100,
+  "category": "mobile-accessories",
+  "oldName": "apple-airpods",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "apple-airpods.webp"
+ },
+ {
+  "productId": 101,
+  "category": "mobile-accessories",
+  "oldName": "apple-airpods-max-silver",
+  "type": "images",
+  "number": 1,
+  "newFile": "apple-airpods-max-silver-1.webp"
+ },
+ {
+  "productId": 101,
+  "category": "mobile-accessories",
+  "oldName": "apple-airpods-max-silver",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "apple-airpods-max-silver.webp"
+ },
+ {
+  "productId": 102,
+  "category": "mobile-accessories",
+  "oldName": "apple-airpower-wireless-charger",
+  "type": "images",
+  "number": 1,
+  "newFile": "apple-airpower-wireless-charger-1.webp"
+ },
+ {
+  "productId": 102,
+  "category": "mobile-accessories",
+  "oldName": "apple-airpower-wireless-charger",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "apple-airpower-wireless-charger.webp"
+ },
+ {
+  "productId": 103,
+  "category": "mobile-accessories",
+  "oldName": "apple-homepod-mini-cosmic-grey",
+  "type": "images",
+  "number": 1,
+  "newFile": "apple-homepod-mini-cosmic-grey-1.webp"
+ },
+ {
+  "productId": 103,
+  "category": "mobile-accessories",
+  "oldName": "apple-homepod-mini-cosmic-grey",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "apple-homepod-mini-cosmic-grey.webp"
+ },
+ {
+  "productId": 104,
+  "category": "mobile-accessories",
+  "oldName": "apple-iphone-charger",
+  "type": "images",
+  "number": 1,
+  "newFile": "apple-iphone-charger-1.webp"
+ },
+ {
+  "productId": 104,
+  "category": "mobile-accessories",
+  "oldName": "apple-iphone-charger",
+  "type": "images",
+  "number": 2,
+  "newFile": "apple-iphone-charger-2.webp"
+ },
+ {
+  "productId": 104,
+  "category": "mobile-accessories",
+  "oldName": "apple-iphone-charger",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "apple-iphone-charger.webp"
+ },
+ {
+  "productId": 105,
+  "category": "mobile-accessories",
+  "oldName": "apple-magsafe-battery-pack",
+  "type": "images",
+  "number": 1,
+  "newFile": "apple-magsafe-battery-pack-1.webp"
+ },
+ {
+  "productId": 105,
+  "category": "mobile-accessories",
+  "oldName": "apple-magsafe-battery-pack",
+  "type": "images",
+  "number": 2,
+  "newFile": "apple-magsafe-battery-pack-2.webp"
+ },
+ {
+  "productId": 105,
+  "category": "mobile-accessories",
+  "oldName": "apple-magsafe-battery-pack",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "apple-magsafe-battery-pack.webp"
+ },
+ {
+  "productId": 106,
+  "category": "mobile-accessories",
+  "oldName": "apple-watch-series-4-gold",
+  "type": "images",
+  "number": 1,
+  "newFile": "apple-watch-series-4-gold-1.webp"
+ },
+ {
+  "productId": 106,
+  "category": "mobile-accessories",
+  "oldName": "apple-watch-series-4-gold",
+  "type": "images",
+  "number": 2,
+  "newFile": "apple-watch-series-4-gold-2.webp"
+ },
+ {
+  "productId": 106,
+  "category": "mobile-accessories",
+  "oldName": "apple-watch-series-4-gold",
+  "type": "images",
+  "number": 3,
+  "newFile": "apple-watch-series-4-gold-3.webp"
+ },
+ {
+  "productId": 106,
+  "category": "mobile-accessories",
+  "oldName": "apple-watch-series-4-gold",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "apple-watch-series-4-gold.webp"
+ },
+ {
+  "productId": 107,
+  "category": "mobile-accessories",
+  "oldName": "beats-flex-wireless-earphones",
+  "type": "images",
+  "number": 1,
+  "newFile": "beats-flex-wireless-earphones-1.webp"
+ },
+ {
+  "productId": 107,
+  "category": "mobile-accessories",
+  "oldName": "beats-flex-wireless-earphones",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "beats-flex-wireless-earphones.webp"
+ },
+ {
+  "productId": 108,
+  "category": "mobile-accessories",
+  "oldName": "iphone-12-silicone-case-with-magsafe-plum",
+  "type": "images",
+  "number": 1,
+  "newFile": "iphone-12-silicone-case-with-magsafe-plum-1.webp"
+ },
+ {
+  "productId": 108,
+  "category": "mobile-accessories",
+  "oldName": "iphone-12-silicone-case-with-magsafe-plum",
+  "type": "images",
+  "number": 2,
+  "newFile": "iphone-12-silicone-case-with-magsafe-plum-2.webp"
+ },
+ {
+  "productId": 108,
+  "category": "mobile-accessories",
+  "oldName": "iphone-12-silicone-case-with-magsafe-plum",
+  "type": "images",
+  "number": 3,
+  "newFile": "iphone-12-silicone-case-with-magsafe-plum-3.webp"
+ },
+ {
+  "productId": 108,
+  "category": "mobile-accessories",
+  "oldName": "iphone-12-silicone-case-with-magsafe-plum",
+  "type": "images",
+  "number": 4,
+  "newFile": "iphone-12-silicone-case-with-magsafe-plum-4.webp"
+ },
+ {
+  "productId": 108,
+  "category": "mobile-accessories",
+  "oldName": "iphone-12-silicone-case-with-magsafe-plum",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "iphone-12-silicone-case-with-magsafe-plum.webp"
+ },
+ {
+  "productId": 109,
+  "category": "mobile-accessories",
+  "oldName": "monopod",
+  "type": "images",
+  "number": 1,
+  "newFile": "monopod-1.webp"
+ },
+ {
+  "productId": 109,
+  "category": "mobile-accessories",
+  "oldName": "monopod",
+  "type": "images",
+  "number": 2,
+  "newFile": "monopod-2.webp"
+ },
+ {
+  "productId": 109,
+  "category": "mobile-accessories",
+  "oldName": "monopod",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "monopod.webp"
+ },
+ {
+  "productId": 110,
+  "category": "mobile-accessories",
+  "oldName": "selfie-lamp-with-iphone",
+  "type": "images",
+  "number": 1,
+  "newFile": "selfie-lamp-with-iphone-1.webp"
+ },
+ {
+  "productId": 110,
+  "category": "mobile-accessories",
+  "oldName": "selfie-lamp-with-iphone",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "selfie-lamp-with-iphone.webp"
+ },
+ {
+  "productId": 111,
+  "category": "mobile-accessories",
+  "oldName": "selfie-stick-monopod",
+  "type": "images",
+  "number": 1,
+  "newFile": "selfie-stick-monopod-1.webp"
+ },
+ {
+  "productId": 111,
+  "category": "mobile-accessories",
+  "oldName": "selfie-stick-monopod",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "selfie-stick-monopod.webp"
+ },
+ {
+  "productId": 112,
+  "category": "mobile-accessories",
+  "oldName": "tv-studio-camera-pedestal",
+  "type": "images",
+  "number": 1,
+  "newFile": "tv-studio-camera-pedestal-1.webp"
+ },
+ {
+  "productId": 112,
+  "category": "mobile-accessories",
+  "oldName": "tv-studio-camera-pedestal",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "tv-studio-camera-pedestal.webp"
+ },
+ {
+  "productId": 113,
+  "category": "motorcycle",
+  "oldName": "generic-motorcycle",
+  "type": "images",
+  "number": 1,
+  "newFile": "generic-motorcycle-1.webp"
+ },
+ {
+  "productId": 113,
+  "category": "motorcycle",
+  "oldName": "generic-motorcycle",
+  "type": "images",
+  "number": 2,
+  "newFile": "generic-motorcycle-2.webp"
+ },
+ {
+  "productId": 113,
+  "category": "motorcycle",
+  "oldName": "generic-motorcycle",
+  "type": "images",
+  "number": 3,
+  "newFile": "generic-motorcycle-3.webp"
+ },
+ {
+  "productId": 113,
+  "category": "motorcycle",
+  "oldName": "generic-motorcycle",
+  "type": "images",
+  "number": 4,
+  "newFile": "generic-motorcycle-4.webp"
+ },
+ {
+  "productId": 113,
+  "category": "motorcycle",
+  "oldName": "generic-motorcycle",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "generic-motorcycle.webp"
+ },
+ {
+  "productId": 114,
+  "category": "motorcycle",
+  "oldName": "kawasaki-z800",
+  "type": "images",
+  "number": 1,
+  "newFile": "kawasaki-z800-1.webp"
+ },
+ {
+  "productId": 114,
+  "category": "motorcycle",
+  "oldName": "kawasaki-z800",
+  "type": "images",
+  "number": 2,
+  "newFile": "kawasaki-z800-2.webp"
+ },
+ {
+  "productId": 114,
+  "category": "motorcycle",
+  "oldName": "kawasaki-z800",
+  "type": "images",
+  "number": 3,
+  "newFile": "kawasaki-z800-3.webp"
+ },
+ {
+  "productId": 114,
+  "category": "motorcycle",
+  "oldName": "kawasaki-z800",
+  "type": "images",
+  "number": 4,
+  "newFile": "kawasaki-z800-4.webp"
+ },
+ {
+  "productId": 114,
+  "category": "motorcycle",
+  "oldName": "kawasaki-z800",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "kawasaki-z800.webp"
+ },
+ {
+  "productId": 115,
+  "category": "motorcycle",
+  "oldName": "motogp-ci.h1",
+  "type": "images",
+  "number": 1,
+  "newFile": "motogp-ci-h1-1.webp"
+ },
+ {
+  "productId": 115,
+  "category": "motorcycle",
+  "oldName": "motogp-ci.h1",
+  "type": "images",
+  "number": 2,
+  "newFile": "motogp-ci-h1-2.webp"
+ },
+ {
+  "productId": 115,
+  "category": "motorcycle",
+  "oldName": "motogp-ci.h1",
+  "type": "images",
+  "number": 3,
+  "newFile": "motogp-ci-h1-3.webp"
+ },
+ {
+  "productId": 115,
+  "category": "motorcycle",
+  "oldName": "motogp-ci.h1",
+  "type": "images",
+  "number": 4,
+  "newFile": "motogp-ci-h1-4.webp"
+ },
+ {
+  "productId": 115,
+  "category": "motorcycle",
+  "oldName": "motogp-ci.h1",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "motogp-ci-h1.webp"
+ },
+ {
+  "productId": 116,
+  "category": "motorcycle",
+  "oldName": "scooter-motorcycle",
+  "type": "images",
+  "number": 1,
+  "newFile": "scooter-motorcycle-1.webp"
+ },
+ {
+  "productId": 116,
+  "category": "motorcycle",
+  "oldName": "scooter-motorcycle",
+  "type": "images",
+  "number": 2,
+  "newFile": "scooter-motorcycle-2.webp"
+ },
+ {
+  "productId": 116,
+  "category": "motorcycle",
+  "oldName": "scooter-motorcycle",
+  "type": "images",
+  "number": 3,
+  "newFile": "scooter-motorcycle-3.webp"
+ },
+ {
+  "productId": 116,
+  "category": "motorcycle",
+  "oldName": "scooter-motorcycle",
+  "type": "images",
+  "number": 4,
+  "newFile": "scooter-motorcycle-4.webp"
+ },
+ {
+  "productId": 116,
+  "category": "motorcycle",
+  "oldName": "scooter-motorcycle",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "scooter-motorcycle.webp"
+ },
+ {
+  "productId": 117,
+  "category": "motorcycle",
+  "oldName": "sportbike-motorcycle",
+  "type": "images",
+  "number": 1,
+  "newFile": "sportbike-motorcycle-1.webp"
+ },
+ {
+  "productId": 117,
+  "category": "motorcycle",
+  "oldName": "sportbike-motorcycle",
+  "type": "images",
+  "number": 2,
+  "newFile": "sportbike-motorcycle-2.webp"
+ },
+ {
+  "productId": 117,
+  "category": "motorcycle",
+  "oldName": "sportbike-motorcycle",
+  "type": "images",
+  "number": 3,
+  "newFile": "sportbike-motorcycle-3.webp"
+ },
+ {
+  "productId": 117,
+  "category": "motorcycle",
+  "oldName": "sportbike-motorcycle",
+  "type": "images",
+  "number": 4,
+  "newFile": "sportbike-motorcycle-4.webp"
+ },
+ {
+  "productId": 117,
+  "category": "motorcycle",
+  "oldName": "sportbike-motorcycle",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "sportbike-motorcycle.webp"
+ },
+ {
+  "productId": 118,
+  "category": "skin-care",
+  "oldName": "attitude-super-leaves-hand-soap",
+  "type": "images",
+  "number": 1,
+  "newFile": "attitude-super-leaves-hand-soap-1.webp"
+ },
+ {
+  "productId": 118,
+  "category": "skin-care",
+  "oldName": "attitude-super-leaves-hand-soap",
+  "type": "images",
+  "number": 2,
+  "newFile": "attitude-super-leaves-hand-soap-2.webp"
+ },
+ {
+  "productId": 118,
+  "category": "skin-care",
+  "oldName": "attitude-super-leaves-hand-soap",
+  "type": "images",
+  "number": 3,
+  "newFile": "attitude-super-leaves-hand-soap-3.webp"
+ },
+ {
+  "productId": 118,
+  "category": "skin-care",
+  "oldName": "attitude-super-leaves-hand-soap",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "attitude-super-leaves-hand-soap.webp"
+ },
+ {
+  "productId": 119,
+  "category": "skin-care",
+  "oldName": "olay-ultra-moisture-shea-butter-body-wash",
+  "type": "images",
+  "number": 1,
+  "newFile": "olay-ultra-moisture-shea-butter-body-wash-1.webp"
+ },
+ {
+  "productId": 119,
+  "category": "skin-care",
+  "oldName": "olay-ultra-moisture-shea-butter-body-wash",
+  "type": "images",
+  "number": 2,
+  "newFile": "olay-ultra-moisture-shea-butter-body-wash-2.webp"
+ },
+ {
+  "productId": 119,
+  "category": "skin-care",
+  "oldName": "olay-ultra-moisture-shea-butter-body-wash",
+  "type": "images",
+  "number": 3,
+  "newFile": "olay-ultra-moisture-shea-butter-body-wash-3.webp"
+ },
+ {
+  "productId": 119,
+  "category": "skin-care",
+  "oldName": "olay-ultra-moisture-shea-butter-body-wash",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "olay-ultra-moisture-shea-butter-body-wash.webp"
+ },
+ {
+  "productId": 120,
+  "category": "skin-care",
+  "oldName": "vaseline-men-body-and-face-lotion",
+  "type": "images",
+  "number": 1,
+  "newFile": "vaseline-men-body-and-face-lotion-1.webp"
+ },
+ {
+  "productId": 120,
+  "category": "skin-care",
+  "oldName": "vaseline-men-body-and-face-lotion",
+  "type": "images",
+  "number": 2,
+  "newFile": "vaseline-men-body-and-face-lotion-2.webp"
+ },
+ {
+  "productId": 120,
+  "category": "skin-care",
+  "oldName": "vaseline-men-body-and-face-lotion",
+  "type": "images",
+  "number": 3,
+  "newFile": "vaseline-men-body-and-face-lotion-3.webp"
+ },
+ {
+  "productId": 120,
+  "category": "skin-care",
+  "oldName": "vaseline-men-body-and-face-lotion",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "vaseline-men-body-and-face-lotion.webp"
+ },
+ {
+  "productId": 121,
+  "category": "smartphones",
+  "oldName": "iphone-5s",
+  "type": "images",
+  "number": 1,
+  "newFile": "iphone-5s-1.webp"
+ },
+ {
+  "productId": 121,
+  "category": "smartphones",
+  "oldName": "iphone-5s",
+  "type": "images",
+  "number": 2,
+  "newFile": "iphone-5s-2.webp"
+ },
+ {
+  "productId": 121,
+  "category": "smartphones",
+  "oldName": "iphone-5s",
+  "type": "images",
+  "number": 3,
+  "newFile": "iphone-5s-3.webp"
+ },
+ {
+  "productId": 121,
+  "category": "smartphones",
+  "oldName": "iphone-5s",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "iphone-5s.webp"
+ },
+ {
+  "productId": 122,
+  "category": "smartphones",
+  "oldName": "iphone-6",
+  "type": "images",
+  "number": 1,
+  "newFile": "iphone-6-1.webp"
+ },
+ {
+  "productId": 122,
+  "category": "smartphones",
+  "oldName": "iphone-6",
+  "type": "images",
+  "number": 2,
+  "newFile": "iphone-6-2.webp"
+ },
+ {
+  "productId": 122,
+  "category": "smartphones",
+  "oldName": "iphone-6",
+  "type": "images",
+  "number": 3,
+  "newFile": "iphone-6-3.webp"
+ },
+ {
+  "productId": 122,
+  "category": "smartphones",
+  "oldName": "iphone-6",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "iphone-6.webp"
+ },
+ {
+  "productId": 123,
+  "category": "smartphones",
+  "oldName": "iphone-13-pro",
+  "type": "images",
+  "number": 1,
+  "newFile": "iphone-13-pro-1.webp"
+ },
+ {
+  "productId": 123,
+  "category": "smartphones",
+  "oldName": "iphone-13-pro",
+  "type": "images",
+  "number": 2,
+  "newFile": "iphone-13-pro-2.webp"
+ },
+ {
+  "productId": 123,
+  "category": "smartphones",
+  "oldName": "iphone-13-pro",
+  "type": "images",
+  "number": 3,
+  "newFile": "iphone-13-pro-3.webp"
+ },
+ {
+  "productId": 123,
+  "category": "smartphones",
+  "oldName": "iphone-13-pro",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "iphone-13-pro.webp"
+ },
+ {
+  "productId": 124,
+  "category": "smartphones",
+  "oldName": "iphone-x",
+  "type": "images",
+  "number": 1,
+  "newFile": "iphone-x-1.webp"
+ },
+ {
+  "productId": 124,
+  "category": "smartphones",
+  "oldName": "iphone-x",
+  "type": "images",
+  "number": 2,
+  "newFile": "iphone-x-2.webp"
+ },
+ {
+  "productId": 124,
+  "category": "smartphones",
+  "oldName": "iphone-x",
+  "type": "images",
+  "number": 3,
+  "newFile": "iphone-x-3.webp"
+ },
+ {
+  "productId": 124,
+  "category": "smartphones",
+  "oldName": "iphone-x",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "iphone-x.webp"
+ },
+ {
+  "productId": 125,
+  "category": "smartphones",
+  "oldName": "oppo-a57",
+  "type": "images",
+  "number": 1,
+  "newFile": "oppo-a57-1.webp"
+ },
+ {
+  "productId": 125,
+  "category": "smartphones",
+  "oldName": "oppo-a57",
+  "type": "images",
+  "number": 2,
+  "newFile": "oppo-a57-2.webp"
+ },
+ {
+  "productId": 125,
+  "category": "smartphones",
+  "oldName": "oppo-a57",
+  "type": "images",
+  "number": 3,
+  "newFile": "oppo-a57-3.webp"
+ },
+ {
+  "productId": 125,
+  "category": "smartphones",
+  "oldName": "oppo-a57",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "oppo-a57.webp"
+ },
+ {
+  "productId": 126,
+  "category": "smartphones",
+  "oldName": "oppo-f19-pro-plus",
+  "type": "images",
+  "number": 1,
+  "newFile": "oppo-f19-pro-plus-1.webp"
+ },
+ {
+  "productId": 126,
+  "category": "smartphones",
+  "oldName": "oppo-f19-pro-plus",
+  "type": "images",
+  "number": 2,
+  "newFile": "oppo-f19-pro-plus-2.webp"
+ },
+ {
+  "productId": 126,
+  "category": "smartphones",
+  "oldName": "oppo-f19-pro-plus",
+  "type": "images",
+  "number": 3,
+  "newFile": "oppo-f19-pro-plus-3.webp"
+ },
+ {
+  "productId": 126,
+  "category": "smartphones",
+  "oldName": "oppo-f19-pro-plus",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "oppo-f19-pro-plus.webp"
+ },
+ {
+  "productId": 127,
+  "category": "smartphones",
+  "oldName": "oppo-k1",
+  "type": "images",
+  "number": 1,
+  "newFile": "oppo-k1-1.webp"
+ },
+ {
+  "productId": 127,
+  "category": "smartphones",
+  "oldName": "oppo-k1",
+  "type": "images",
+  "number": 2,
+  "newFile": "oppo-k1-2.webp"
+ },
+ {
+  "productId": 127,
+  "category": "smartphones",
+  "oldName": "oppo-k1",
+  "type": "images",
+  "number": 3,
+  "newFile": "oppo-k1-3.webp"
+ },
+ {
+  "productId": 127,
+  "category": "smartphones",
+  "oldName": "oppo-k1",
+  "type": "images",
+  "number": 4,
+  "newFile": "oppo-k1-4.webp"
+ },
+ {
+  "productId": 127,
+  "category": "smartphones",
+  "oldName": "oppo-k1",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "oppo-k1.webp"
+ },
+ {
+  "productId": 128,
+  "category": "smartphones",
+  "oldName": "realme-c35",
+  "type": "images",
+  "number": 1,
+  "newFile": "realme-c35-1.webp"
+ },
+ {
+  "productId": 128,
+  "category": "smartphones",
+  "oldName": "realme-c35",
+  "type": "images",
+  "number": 2,
+  "newFile": "realme-c35-2.webp"
+ },
+ {
+  "productId": 128,
+  "category": "smartphones",
+  "oldName": "realme-c35",
+  "type": "images",
+  "number": 3,
+  "newFile": "realme-c35-3.webp"
+ },
+ {
+  "productId": 128,
+  "category": "smartphones",
+  "oldName": "realme-c35",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "realme-c35.webp"
+ },
+ {
+  "productId": 129,
+  "category": "smartphones",
+  "oldName": "realme-x",
+  "type": "images",
+  "number": 1,
+  "newFile": "realme-x-1.webp"
+ },
+ {
+  "productId": 129,
+  "category": "smartphones",
+  "oldName": "realme-x",
+  "type": "images",
+  "number": 2,
+  "newFile": "realme-x-2.webp"
+ },
+ {
+  "productId": 129,
+  "category": "smartphones",
+  "oldName": "realme-x",
+  "type": "images",
+  "number": 3,
+  "newFile": "realme-x-3.webp"
+ },
+ {
+  "productId": 129,
+  "category": "smartphones",
+  "oldName": "realme-x",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "realme-x.webp"
+ },
+ {
+  "productId": 130,
+  "category": "smartphones",
+  "oldName": "realme-xt",
+  "type": "images",
+  "number": 1,
+  "newFile": "realme-xt-1.webp"
+ },
+ {
+  "productId": 130,
+  "category": "smartphones",
+  "oldName": "realme-xt",
+  "type": "images",
+  "number": 2,
+  "newFile": "realme-xt-2.webp"
+ },
+ {
+  "productId": 130,
+  "category": "smartphones",
+  "oldName": "realme-xt",
+  "type": "images",
+  "number": 3,
+  "newFile": "realme-xt-3.webp"
+ },
+ {
+  "productId": 130,
+  "category": "smartphones",
+  "oldName": "realme-xt",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "realme-xt.webp"
+ },
+ {
+  "productId": 131,
+  "category": "smartphones",
+  "oldName": "samsung-galaxy-s7",
+  "type": "images",
+  "number": 1,
+  "newFile": "samsung-galaxy-s7-1.webp"
+ },
+ {
+  "productId": 131,
+  "category": "smartphones",
+  "oldName": "samsung-galaxy-s7",
+  "type": "images",
+  "number": 2,
+  "newFile": "samsung-galaxy-s7-2.webp"
+ },
+ {
+  "productId": 131,
+  "category": "smartphones",
+  "oldName": "samsung-galaxy-s7",
+  "type": "images",
+  "number": 3,
+  "newFile": "samsung-galaxy-s7-3.webp"
+ },
+ {
+  "productId": 131,
+  "category": "smartphones",
+  "oldName": "samsung-galaxy-s7",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "samsung-galaxy-s7.webp"
+ },
+ {
+  "productId": 132,
+  "category": "smartphones",
+  "oldName": "samsung-galaxy-s8",
+  "type": "images",
+  "number": 1,
+  "newFile": "samsung-galaxy-s8-1.webp"
+ },
+ {
+  "productId": 132,
+  "category": "smartphones",
+  "oldName": "samsung-galaxy-s8",
+  "type": "images",
+  "number": 2,
+  "newFile": "samsung-galaxy-s8-2.webp"
+ },
+ {
+  "productId": 132,
+  "category": "smartphones",
+  "oldName": "samsung-galaxy-s8",
+  "type": "images",
+  "number": 3,
+  "newFile": "samsung-galaxy-s8-3.webp"
+ },
+ {
+  "productId": 132,
+  "category": "smartphones",
+  "oldName": "samsung-galaxy-s8",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "samsung-galaxy-s8.webp"
+ },
+ {
+  "productId": 133,
+  "category": "smartphones",
+  "oldName": "samsung-galaxy-s10",
+  "type": "images",
+  "number": 1,
+  "newFile": "samsung-galaxy-s10-1.webp"
+ },
+ {
+  "productId": 133,
+  "category": "smartphones",
+  "oldName": "samsung-galaxy-s10",
+  "type": "images",
+  "number": 2,
+  "newFile": "samsung-galaxy-s10-2.webp"
+ },
+ {
+  "productId": 133,
+  "category": "smartphones",
+  "oldName": "samsung-galaxy-s10",
+  "type": "images",
+  "number": 3,
+  "newFile": "samsung-galaxy-s10-3.webp"
+ },
+ {
+  "productId": 133,
+  "category": "smartphones",
+  "oldName": "samsung-galaxy-s10",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "samsung-galaxy-s10.webp"
+ },
+ {
+  "productId": 134,
+  "category": "smartphones",
+  "oldName": "vivo-s1",
+  "type": "images",
+  "number": 1,
+  "newFile": "vivo-s1-1.webp"
+ },
+ {
+  "productId": 134,
+  "category": "smartphones",
+  "oldName": "vivo-s1",
+  "type": "images",
+  "number": 2,
+  "newFile": "vivo-s1-2.webp"
+ },
+ {
+  "productId": 134,
+  "category": "smartphones",
+  "oldName": "vivo-s1",
+  "type": "images",
+  "number": 3,
+  "newFile": "vivo-s1-3.webp"
+ },
+ {
+  "productId": 134,
+  "category": "smartphones",
+  "oldName": "vivo-s1",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "vivo-s1.webp"
+ },
+ {
+  "productId": 135,
+  "category": "smartphones",
+  "oldName": "vivo-v9",
+  "type": "images",
+  "number": 1,
+  "newFile": "vivo-v9-1.webp"
+ },
+ {
+  "productId": 135,
+  "category": "smartphones",
+  "oldName": "vivo-v9",
+  "type": "images",
+  "number": 2,
+  "newFile": "vivo-v9-2.webp"
+ },
+ {
+  "productId": 135,
+  "category": "smartphones",
+  "oldName": "vivo-v9",
+  "type": "images",
+  "number": 3,
+  "newFile": "vivo-v9-3.webp"
+ },
+ {
+  "productId": 135,
+  "category": "smartphones",
+  "oldName": "vivo-v9",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "vivo-v9.webp"
+ },
+ {
+  "productId": 136,
+  "category": "smartphones",
+  "oldName": "vivo-x21",
+  "type": "images",
+  "number": 1,
+  "newFile": "vivo-x21-1.webp"
+ },
+ {
+  "productId": 136,
+  "category": "smartphones",
+  "oldName": "vivo-x21",
+  "type": "images",
+  "number": 2,
+  "newFile": "vivo-x21-2.webp"
+ },
+ {
+  "productId": 136,
+  "category": "smartphones",
+  "oldName": "vivo-x21",
+  "type": "images",
+  "number": 3,
+  "newFile": "vivo-x21-3.webp"
+ },
+ {
+  "productId": 136,
+  "category": "smartphones",
+  "oldName": "vivo-x21",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "vivo-x21.webp"
+ },
+ {
+  "productId": 137,
+  "category": "sports-accessories",
+  "oldName": "american-football",
+  "type": "images",
+  "number": 1,
+  "newFile": "american-football-1.webp"
+ },
+ {
+  "productId": 137,
+  "category": "sports-accessories",
+  "oldName": "american-football",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "american-football.webp"
+ },
+ {
+  "productId": 138,
+  "category": "sports-accessories",
+  "oldName": "baseball-ball",
+  "type": "images",
+  "number": 1,
+  "newFile": "baseball-ball-1.webp"
+ },
+ {
+  "productId": 138,
+  "category": "sports-accessories",
+  "oldName": "baseball-ball",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "baseball-ball.webp"
+ },
+ {
+  "productId": 139,
+  "category": "sports-accessories",
+  "oldName": "baseball-glove",
+  "type": "images",
+  "number": 1,
+  "newFile": "baseball-glove-1.webp"
+ },
+ {
+  "productId": 139,
+  "category": "sports-accessories",
+  "oldName": "baseball-glove",
+  "type": "images",
+  "number": 2,
+  "newFile": "baseball-glove-2.webp"
+ },
+ {
+  "productId": 139,
+  "category": "sports-accessories",
+  "oldName": "baseball-glove",
+  "type": "images",
+  "number": 3,
+  "newFile": "baseball-glove-3.webp"
+ },
+ {
+  "productId": 139,
+  "category": "sports-accessories",
+  "oldName": "baseball-glove",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "baseball-glove.webp"
+ },
+ {
+  "productId": 140,
+  "category": "sports-accessories",
+  "oldName": "basketball",
+  "type": "images",
+  "number": 1,
+  "newFile": "basketball-1.webp"
+ },
+ {
+  "productId": 140,
+  "category": "sports-accessories",
+  "oldName": "basketball",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "basketball.webp"
+ },
+ {
+  "productId": 141,
+  "category": "sports-accessories",
+  "oldName": "basketball-rim",
+  "type": "images",
+  "number": 1,
+  "newFile": "basketball-rim-1.webp"
+ },
+ {
+  "productId": 141,
+  "category": "sports-accessories",
+  "oldName": "basketball-rim",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "basketball-rim.webp"
+ },
+ {
+  "productId": 142,
+  "category": "sports-accessories",
+  "oldName": "cricket-ball",
+  "type": "images",
+  "number": 1,
+  "newFile": "cricket-ball-1.webp"
+ },
+ {
+  "productId": 142,
+  "category": "sports-accessories",
+  "oldName": "cricket-ball",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "cricket-ball.webp"
+ },
+ {
+  "productId": 143,
+  "category": "sports-accessories",
+  "oldName": "cricket-bat",
+  "type": "images",
+  "number": 1,
+  "newFile": "cricket-bat-1.webp"
+ },
+ {
+  "productId": 143,
+  "category": "sports-accessories",
+  "oldName": "cricket-bat",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "cricket-bat.webp"
+ },
+ {
+  "productId": 144,
+  "category": "sports-accessories",
+  "oldName": "cricket-helmet",
+  "type": "images",
+  "number": 1,
+  "newFile": "cricket-helmet-1.webp"
+ },
+ {
+  "productId": 144,
+  "category": "sports-accessories",
+  "oldName": "cricket-helmet",
+  "type": "images",
+  "number": 2,
+  "newFile": "cricket-helmet-2.webp"
+ },
+ {
+  "productId": 144,
+  "category": "sports-accessories",
+  "oldName": "cricket-helmet",
+  "type": "images",
+  "number": 3,
+  "newFile": "cricket-helmet-3.webp"
+ },
+ {
+  "productId": 144,
+  "category": "sports-accessories",
+  "oldName": "cricket-helmet",
+  "type": "images",
+  "number": 4,
+  "newFile": "cricket-helmet-4.webp"
+ },
+ {
+  "productId": 144,
+  "category": "sports-accessories",
+  "oldName": "cricket-helmet",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "cricket-helmet.webp"
+ },
+ {
+  "productId": 145,
+  "category": "sports-accessories",
+  "oldName": "cricket-wicket",
+  "type": "images",
+  "number": 1,
+  "newFile": "cricket-wicket-1.webp"
+ },
+ {
+  "productId": 145,
+  "category": "sports-accessories",
+  "oldName": "cricket-wicket",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "cricket-wicket.webp"
+ },
+ {
+  "productId": 146,
+  "category": "sports-accessories",
+  "oldName": "feather-shuttlecock",
+  "type": "images",
+  "number": 1,
+  "newFile": "feather-shuttlecock-1.webp"
+ },
+ {
+  "productId": 146,
+  "category": "sports-accessories",
+  "oldName": "feather-shuttlecock",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "feather-shuttlecock.webp"
+ },
+ {
+  "productId": 147,
+  "category": "sports-accessories",
+  "oldName": "football",
+  "type": "images",
+  "number": 1,
+  "newFile": "football-1.webp"
+ },
+ {
+  "productId": 147,
+  "category": "sports-accessories",
+  "oldName": "football",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "football.webp"
+ },
+ {
+  "productId": 148,
+  "category": "sports-accessories",
+  "oldName": "golf-ball",
+  "type": "images",
+  "number": 1,
+  "newFile": "golf-ball-1.webp"
+ },
+ {
+  "productId": 148,
+  "category": "sports-accessories",
+  "oldName": "golf-ball",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "golf-ball.webp"
+ },
+ {
+  "productId": 149,
+  "category": "sports-accessories",
+  "oldName": "iron-golf",
+  "type": "images",
+  "number": 1,
+  "newFile": "iron-golf-1.webp"
+ },
+ {
+  "productId": 149,
+  "category": "sports-accessories",
+  "oldName": "iron-golf",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "iron-golf.webp"
+ },
+ {
+  "productId": 150,
+  "category": "sports-accessories",
+  "oldName": "metal-baseball-bat",
+  "type": "images",
+  "number": 1,
+  "newFile": "metal-baseball-bat-1.webp"
+ },
+ {
+  "productId": 150,
+  "category": "sports-accessories",
+  "oldName": "metal-baseball-bat",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "metal-baseball-bat.webp"
+ },
+ {
+  "productId": 151,
+  "category": "sports-accessories",
+  "oldName": "tennis-ball",
+  "type": "images",
+  "number": 1,
+  "newFile": "tennis-ball-1.webp"
+ },
+ {
+  "productId": 151,
+  "category": "sports-accessories",
+  "oldName": "tennis-ball",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "tennis-ball.webp"
+ },
+ {
+  "productId": 152,
+  "category": "sports-accessories",
+  "oldName": "tennis-racket",
+  "type": "images",
+  "number": 1,
+  "newFile": "tennis-racket-1.webp"
+ },
+ {
+  "productId": 152,
+  "category": "sports-accessories",
+  "oldName": "tennis-racket",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "tennis-racket.webp"
+ },
+ {
+  "productId": 153,
+  "category": "sports-accessories",
+  "oldName": "volleyball",
+  "type": "images",
+  "number": 1,
+  "newFile": "volleyball-1.webp"
+ },
+ {
+  "productId": 153,
+  "category": "sports-accessories",
+  "oldName": "volleyball",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "volleyball.webp"
+ },
+ {
+  "productId": 154,
+  "category": "sunglasses",
+  "oldName": "black-sun-glasses",
+  "type": "images",
+  "number": 1,
+  "newFile": "black-sun-glasses-1.webp"
+ },
+ {
+  "productId": 154,
+  "category": "sunglasses",
+  "oldName": "black-sun-glasses",
+  "type": "images",
+  "number": 2,
+  "newFile": "black-sun-glasses-2.webp"
+ },
+ {
+  "productId": 154,
+  "category": "sunglasses",
+  "oldName": "black-sun-glasses",
+  "type": "images",
+  "number": 3,
+  "newFile": "black-sun-glasses-3.webp"
+ },
+ {
+  "productId": 154,
+  "category": "sunglasses",
+  "oldName": "black-sun-glasses",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "black-sun-glasses.webp"
+ },
+ {
+  "productId": 155,
+  "category": "sunglasses",
+  "oldName": "classic-sun-glasses",
+  "type": "images",
+  "number": 1,
+  "newFile": "classic-sun-glasses-1.webp"
+ },
+ {
+  "productId": 155,
+  "category": "sunglasses",
+  "oldName": "classic-sun-glasses",
+  "type": "images",
+  "number": 2,
+  "newFile": "classic-sun-glasses-2.webp"
+ },
+ {
+  "productId": 155,
+  "category": "sunglasses",
+  "oldName": "classic-sun-glasses",
+  "type": "images",
+  "number": 3,
+  "newFile": "classic-sun-glasses-3.webp"
+ },
+ {
+  "productId": 155,
+  "category": "sunglasses",
+  "oldName": "classic-sun-glasses",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "classic-sun-glasses.webp"
+ },
+ {
+  "productId": 156,
+  "category": "sunglasses",
+  "oldName": "green-and-black-glasses",
+  "type": "images",
+  "number": 1,
+  "newFile": "green-and-black-glasses-1.webp"
+ },
+ {
+  "productId": 156,
+  "category": "sunglasses",
+  "oldName": "green-and-black-glasses",
+  "type": "images",
+  "number": 2,
+  "newFile": "green-and-black-glasses-2.webp"
+ },
+ {
+  "productId": 156,
+  "category": "sunglasses",
+  "oldName": "green-and-black-glasses",
+  "type": "images",
+  "number": 3,
+  "newFile": "green-and-black-glasses-3.webp"
+ },
+ {
+  "productId": 156,
+  "category": "sunglasses",
+  "oldName": "green-and-black-glasses",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "green-and-black-glasses.webp"
+ },
+ {
+  "productId": 157,
+  "category": "sunglasses",
+  "oldName": "party-glasses",
+  "type": "images",
+  "number": 1,
+  "newFile": "party-glasses-1.webp"
+ },
+ {
+  "productId": 157,
+  "category": "sunglasses",
+  "oldName": "party-glasses",
+  "type": "images",
+  "number": 2,
+  "newFile": "party-glasses-2.webp"
+ },
+ {
+  "productId": 157,
+  "category": "sunglasses",
+  "oldName": "party-glasses",
+  "type": "images",
+  "number": 3,
+  "newFile": "party-glasses-3.webp"
+ },
+ {
+  "productId": 157,
+  "category": "sunglasses",
+  "oldName": "party-glasses",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "party-glasses.webp"
+ },
+ {
+  "productId": 158,
+  "category": "sunglasses",
+  "oldName": "sunglasses",
+  "type": "images",
+  "number": 1,
+  "newFile": "sunglasses-1.webp"
+ },
+ {
+  "productId": 158,
+  "category": "sunglasses",
+  "oldName": "sunglasses",
+  "type": "images",
+  "number": 2,
+  "newFile": "sunglasses-2.webp"
+ },
+ {
+  "productId": 158,
+  "category": "sunglasses",
+  "oldName": "sunglasses",
+  "type": "images",
+  "number": 3,
+  "newFile": "sunglasses-3.webp"
+ },
+ {
+  "productId": 158,
+  "category": "sunglasses",
+  "oldName": "sunglasses",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "sunglasses.webp"
+ },
+ {
+  "productId": 159,
+  "category": "tablets",
+  "oldName": "ipad-mini-2021-starlight",
+  "type": "images",
+  "number": 1,
+  "newFile": "ipad-mini-2021-starlight-1.webp"
+ },
+ {
+  "productId": 159,
+  "category": "tablets",
+  "oldName": "ipad-mini-2021-starlight",
+  "type": "images",
+  "number": 2,
+  "newFile": "ipad-mini-2021-starlight-2.webp"
+ },
+ {
+  "productId": 159,
+  "category": "tablets",
+  "oldName": "ipad-mini-2021-starlight",
+  "type": "images",
+  "number": 3,
+  "newFile": "ipad-mini-2021-starlight-3.webp"
+ },
+ {
+  "productId": 159,
+  "category": "tablets",
+  "oldName": "ipad-mini-2021-starlight",
+  "type": "images",
+  "number": 4,
+  "newFile": "ipad-mini-2021-starlight-4.webp"
+ },
+ {
+  "productId": 159,
+  "category": "tablets",
+  "oldName": "ipad-mini-2021-starlight",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "ipad-mini-2021-starlight.webp"
+ },
+ {
+  "productId": 160,
+  "category": "tablets",
+  "oldName": "samsung-galaxy-tab-s8-plus-grey",
+  "type": "images",
+  "number": 1,
+  "newFile": "samsung-galaxy-tab-s8-plus-grey-1.webp"
+ },
+ {
+  "productId": 160,
+  "category": "tablets",
+  "oldName": "samsung-galaxy-tab-s8-plus-grey",
+  "type": "images",
+  "number": 2,
+  "newFile": "samsung-galaxy-tab-s8-plus-grey-2.webp"
+ },
+ {
+  "productId": 160,
+  "category": "tablets",
+  "oldName": "samsung-galaxy-tab-s8-plus-grey",
+  "type": "images",
+  "number": 3,
+  "newFile": "samsung-galaxy-tab-s8-plus-grey-3.webp"
+ },
+ {
+  "productId": 160,
+  "category": "tablets",
+  "oldName": "samsung-galaxy-tab-s8-plus-grey",
+  "type": "images",
+  "number": 4,
+  "newFile": "samsung-galaxy-tab-s8-plus-grey-4.webp"
+ },
+ {
+  "productId": 160,
+  "category": "tablets",
+  "oldName": "samsung-galaxy-tab-s8-plus-grey",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "samsung-galaxy-tab-s8-plus-grey.webp"
+ },
+ {
+  "productId": 161,
+  "category": "tablets",
+  "oldName": "samsung-galaxy-tab-white",
+  "type": "images",
+  "number": 1,
+  "newFile": "samsung-galaxy-tab-white-1.webp"
+ },
+ {
+  "productId": 161,
+  "category": "tablets",
+  "oldName": "samsung-galaxy-tab-white",
+  "type": "images",
+  "number": 2,
+  "newFile": "samsung-galaxy-tab-white-2.webp"
+ },
+ {
+  "productId": 161,
+  "category": "tablets",
+  "oldName": "samsung-galaxy-tab-white",
+  "type": "images",
+  "number": 3,
+  "newFile": "samsung-galaxy-tab-white-3.webp"
+ },
+ {
+  "productId": 161,
+  "category": "tablets",
+  "oldName": "samsung-galaxy-tab-white",
+  "type": "images",
+  "number": 4,
+  "newFile": "samsung-galaxy-tab-white-4.webp"
+ },
+ {
+  "productId": 161,
+  "category": "tablets",
+  "oldName": "samsung-galaxy-tab-white",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "samsung-galaxy-tab-white.webp"
+ },
+ {
+  "productId": 162,
+  "category": "tops",
+  "oldName": "blue-frock",
+  "type": "images",
+  "number": 1,
+  "newFile": "blue-frock-1.webp"
+ },
+ {
+  "productId": 162,
+  "category": "tops",
+  "oldName": "blue-frock",
+  "type": "images",
+  "number": 2,
+  "newFile": "blue-frock-2.webp"
+ },
+ {
+  "productId": 162,
+  "category": "tops",
+  "oldName": "blue-frock",
+  "type": "images",
+  "number": 3,
+  "newFile": "blue-frock-3.webp"
+ },
+ {
+  "productId": 162,
+  "category": "tops",
+  "oldName": "blue-frock",
+  "type": "images",
+  "number": 4,
+  "newFile": "blue-frock-4.webp"
+ },
+ {
+  "productId": 162,
+  "category": "tops",
+  "oldName": "blue-frock",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "blue-frock.webp"
+ },
+ {
+  "productId": 163,
+  "category": "tops",
+  "oldName": "girl-summer-dress",
+  "type": "images",
+  "number": 1,
+  "newFile": "girl-summer-dress-1.webp"
+ },
+ {
+  "productId": 163,
+  "category": "tops",
+  "oldName": "girl-summer-dress",
+  "type": "images",
+  "number": 2,
+  "newFile": "girl-summer-dress-2.webp"
+ },
+ {
+  "productId": 163,
+  "category": "tops",
+  "oldName": "girl-summer-dress",
+  "type": "images",
+  "number": 3,
+  "newFile": "girl-summer-dress-3.webp"
+ },
+ {
+  "productId": 163,
+  "category": "tops",
+  "oldName": "girl-summer-dress",
+  "type": "images",
+  "number": 4,
+  "newFile": "girl-summer-dress-4.webp"
+ },
+ {
+  "productId": 163,
+  "category": "tops",
+  "oldName": "girl-summer-dress",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "girl-summer-dress.webp"
+ },
+ {
+  "productId": 164,
+  "category": "tops",
+  "oldName": "gray-dress",
+  "type": "images",
+  "number": 1,
+  "newFile": "gray-dress-1.webp"
+ },
+ {
+  "productId": 164,
+  "category": "tops",
+  "oldName": "gray-dress",
+  "type": "images",
+  "number": 2,
+  "newFile": "gray-dress-2.webp"
+ },
+ {
+  "productId": 164,
+  "category": "tops",
+  "oldName": "gray-dress",
+  "type": "images",
+  "number": 3,
+  "newFile": "gray-dress-3.webp"
+ },
+ {
+  "productId": 164,
+  "category": "tops",
+  "oldName": "gray-dress",
+  "type": "images",
+  "number": 4,
+  "newFile": "gray-dress-4.webp"
+ },
+ {
+  "productId": 164,
+  "category": "tops",
+  "oldName": "gray-dress",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "gray-dress.webp"
+ },
+ {
+  "productId": 165,
+  "category": "tops",
+  "oldName": "short-frock",
+  "type": "images",
+  "number": 1,
+  "newFile": "short-frock-1.webp"
+ },
+ {
+  "productId": 165,
+  "category": "tops",
+  "oldName": "short-frock",
+  "type": "images",
+  "number": 2,
+  "newFile": "short-frock-2.webp"
+ },
+ {
+  "productId": 165,
+  "category": "tops",
+  "oldName": "short-frock",
+  "type": "images",
+  "number": 3,
+  "newFile": "short-frock-3.webp"
+ },
+ {
+  "productId": 165,
+  "category": "tops",
+  "oldName": "short-frock",
+  "type": "images",
+  "number": 4,
+  "newFile": "short-frock-4.webp"
+ },
+ {
+  "productId": 165,
+  "category": "tops",
+  "oldName": "short-frock",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "short-frock.webp"
+ },
+ {
+  "productId": 166,
+  "category": "tops",
+  "oldName": "tartan-dress",
+  "type": "images",
+  "number": 1,
+  "newFile": "tartan-dress-1.webp"
+ },
+ {
+  "productId": 166,
+  "category": "tops",
+  "oldName": "tartan-dress",
+  "type": "images",
+  "number": 2,
+  "newFile": "tartan-dress-2.webp"
+ },
+ {
+  "productId": 166,
+  "category": "tops",
+  "oldName": "tartan-dress",
+  "type": "images",
+  "number": 3,
+  "newFile": "tartan-dress-3.webp"
+ },
+ {
+  "productId": 166,
+  "category": "tops",
+  "oldName": "tartan-dress",
+  "type": "images",
+  "number": 4,
+  "newFile": "tartan-dress-4.webp"
+ },
+ {
+  "productId": 166,
+  "category": "tops",
+  "oldName": "tartan-dress",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "tartan-dress.webp"
+ },
+ {
+  "productId": 167,
+  "category": "vehicle",
+  "oldName": "300-touring",
+  "type": "images",
+  "number": 1,
+  "newFile": "300-touring-1.webp"
+ },
+ {
+  "productId": 167,
+  "category": "vehicle",
+  "oldName": "300-touring",
+  "type": "images",
+  "number": 2,
+  "newFile": "300-touring-2.webp"
+ },
+ {
+  "productId": 167,
+  "category": "vehicle",
+  "oldName": "300-touring",
+  "type": "images",
+  "number": 3,
+  "newFile": "300-touring-3.webp"
+ },
+ {
+  "productId": 167,
+  "category": "vehicle",
+  "oldName": "300-touring",
+  "type": "images",
+  "number": 4,
+  "newFile": "300-touring-4.webp"
+ },
+ {
+  "productId": 167,
+  "category": "vehicle",
+  "oldName": "300-touring",
+  "type": "images",
+  "number": 5,
+  "newFile": "300-touring-5.webp"
+ },
+ {
+  "productId": 167,
+  "category": "vehicle",
+  "oldName": "300-touring",
+  "type": "images",
+  "number": 6,
+  "newFile": "300-touring-6.webp"
+ },
+ {
+  "productId": 167,
+  "category": "vehicle",
+  "oldName": "300-touring",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "300-touring.webp"
+ },
+ {
+  "productId": 168,
+  "category": "vehicle",
+  "oldName": "charger-sxt-rwd",
+  "type": "images",
+  "number": 1,
+  "newFile": "charger-sxt-rwd-1.webp"
+ },
+ {
+  "productId": 168,
+  "category": "vehicle",
+  "oldName": "charger-sxt-rwd",
+  "type": "images",
+  "number": 2,
+  "newFile": "charger-sxt-rwd-2.webp"
+ },
+ {
+  "productId": 168,
+  "category": "vehicle",
+  "oldName": "charger-sxt-rwd",
+  "type": "images",
+  "number": 3,
+  "newFile": "charger-sxt-rwd-3.webp"
+ },
+ {
+  "productId": 168,
+  "category": "vehicle",
+  "oldName": "charger-sxt-rwd",
+  "type": "images",
+  "number": 4,
+  "newFile": "charger-sxt-rwd-4.webp"
+ },
+ {
+  "productId": 168,
+  "category": "vehicle",
+  "oldName": "charger-sxt-rwd",
+  "type": "images",
+  "number": 5,
+  "newFile": "charger-sxt-rwd-5.webp"
+ },
+ {
+  "productId": 168,
+  "category": "vehicle",
+  "oldName": "charger-sxt-rwd",
+  "type": "images",
+  "number": 6,
+  "newFile": "charger-sxt-rwd-6.webp"
+ },
+ {
+  "productId": 168,
+  "category": "vehicle",
+  "oldName": "charger-sxt-rwd",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "charger-sxt-rwd.webp"
+ },
+ {
+  "productId": 169,
+  "category": "vehicle",
+  "oldName": "dodge-hornet-gt-plus",
+  "type": "images",
+  "number": 1,
+  "newFile": "dodge-hornet-gt-plus-1.webp"
+ },
+ {
+  "productId": 169,
+  "category": "vehicle",
+  "oldName": "dodge-hornet-gt-plus",
+  "type": "images",
+  "number": 2,
+  "newFile": "dodge-hornet-gt-plus-2.webp"
+ },
+ {
+  "productId": 169,
+  "category": "vehicle",
+  "oldName": "dodge-hornet-gt-plus",
+  "type": "images",
+  "number": 3,
+  "newFile": "dodge-hornet-gt-plus-3.webp"
+ },
+ {
+  "productId": 169,
+  "category": "vehicle",
+  "oldName": "dodge-hornet-gt-plus",
+  "type": "images",
+  "number": 4,
+  "newFile": "dodge-hornet-gt-plus-4.webp"
+ },
+ {
+  "productId": 169,
+  "category": "vehicle",
+  "oldName": "dodge-hornet-gt-plus",
+  "type": "images",
+  "number": 5,
+  "newFile": "dodge-hornet-gt-plus-5.webp"
+ },
+ {
+  "productId": 169,
+  "category": "vehicle",
+  "oldName": "dodge-hornet-gt-plus",
+  "type": "images",
+  "number": 6,
+  "newFile": "dodge-hornet-gt-plus-6.webp"
+ },
+ {
+  "productId": 169,
+  "category": "vehicle",
+  "oldName": "dodge-hornet-gt-plus",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "dodge-hornet-gt-plus.webp"
+ },
+ {
+  "productId": 170,
+  "category": "vehicle",
+  "oldName": "durango-sxt-rwd",
+  "type": "images",
+  "number": 1,
+  "newFile": "durango-sxt-rwd-1.webp"
+ },
+ {
+  "productId": 170,
+  "category": "vehicle",
+  "oldName": "durango-sxt-rwd",
+  "type": "images",
+  "number": 2,
+  "newFile": "durango-sxt-rwd-2.webp"
+ },
+ {
+  "productId": 170,
+  "category": "vehicle",
+  "oldName": "durango-sxt-rwd",
+  "type": "images",
+  "number": 3,
+  "newFile": "durango-sxt-rwd-3.webp"
+ },
+ {
+  "productId": 170,
+  "category": "vehicle",
+  "oldName": "durango-sxt-rwd",
+  "type": "images",
+  "number": 4,
+  "newFile": "durango-sxt-rwd-4.webp"
+ },
+ {
+  "productId": 170,
+  "category": "vehicle",
+  "oldName": "durango-sxt-rwd",
+  "type": "images",
+  "number": 5,
+  "newFile": "durango-sxt-rwd-5.webp"
+ },
+ {
+  "productId": 170,
+  "category": "vehicle",
+  "oldName": "durango-sxt-rwd",
+  "type": "images",
+  "number": 6,
+  "newFile": "durango-sxt-rwd-6.webp"
+ },
+ {
+  "productId": 170,
+  "category": "vehicle",
+  "oldName": "durango-sxt-rwd",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "durango-sxt-rwd.webp"
+ },
+ {
+  "productId": 171,
+  "category": "vehicle",
+  "oldName": "pacifica-touring",
+  "type": "images",
+  "number": 1,
+  "newFile": "pacifica-touring-1.webp"
+ },
+ {
+  "productId": 171,
+  "category": "vehicle",
+  "oldName": "pacifica-touring",
+  "type": "images",
+  "number": 2,
+  "newFile": "pacifica-touring-2.webp"
+ },
+ {
+  "productId": 171,
+  "category": "vehicle",
+  "oldName": "pacifica-touring",
+  "type": "images",
+  "number": 3,
+  "newFile": "pacifica-touring-3.webp"
+ },
+ {
+  "productId": 171,
+  "category": "vehicle",
+  "oldName": "pacifica-touring",
+  "type": "images",
+  "number": 4,
+  "newFile": "pacifica-touring-4.webp"
+ },
+ {
+  "productId": 171,
+  "category": "vehicle",
+  "oldName": "pacifica-touring",
+  "type": "images",
+  "number": 5,
+  "newFile": "pacifica-touring-5.webp"
+ },
+ {
+  "productId": 171,
+  "category": "vehicle",
+  "oldName": "pacifica-touring",
+  "type": "images",
+  "number": 6,
+  "newFile": "pacifica-touring-6.webp"
+ },
+ {
+  "productId": 171,
+  "category": "vehicle",
+  "oldName": "pacifica-touring",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "pacifica-touring.webp"
+ },
+ {
+  "productId": 172,
+  "category": "womens-bags",
+  "oldName": "blue-women's-handbag",
+  "type": "images",
+  "number": 1,
+  "newFile": "blue-womens-handbag-1.webp"
+ },
+ {
+  "productId": 172,
+  "category": "womens-bags",
+  "oldName": "blue-women's-handbag",
+  "type": "images",
+  "number": 2,
+  "newFile": "blue-womens-handbag-2.webp"
+ },
+ {
+  "productId": 172,
+  "category": "womens-bags",
+  "oldName": "blue-women's-handbag",
+  "type": "images",
+  "number": 3,
+  "newFile": "blue-womens-handbag-3.webp"
+ },
+ {
+  "productId": 172,
+  "category": "womens-bags",
+  "oldName": "blue-women's-handbag",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "blue-womens-handbag.webp"
+ },
+ {
+  "productId": 173,
+  "category": "womens-bags",
+  "oldName": "heshe-women's-leather-bag",
+  "type": "images",
+  "number": 1,
+  "newFile": "heshe-womens-leather-bag-1.webp"
+ },
+ {
+  "productId": 173,
+  "category": "womens-bags",
+  "oldName": "heshe-women's-leather-bag",
+  "type": "images",
+  "number": 2,
+  "newFile": "heshe-womens-leather-bag-2.webp"
+ },
+ {
+  "productId": 173,
+  "category": "womens-bags",
+  "oldName": "heshe-women's-leather-bag",
+  "type": "images",
+  "number": 3,
+  "newFile": "heshe-womens-leather-bag-3.webp"
+ },
+ {
+  "productId": 173,
+  "category": "womens-bags",
+  "oldName": "heshe-women's-leather-bag",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "heshe-womens-leather-bag.webp"
+ },
+ {
+  "productId": 174,
+  "category": "womens-bags",
+  "oldName": "prada-women-bag",
+  "type": "images",
+  "number": 1,
+  "newFile": "prada-women-bag-1.webp"
+ },
+ {
+  "productId": 174,
+  "category": "womens-bags",
+  "oldName": "prada-women-bag",
+  "type": "images",
+  "number": 2,
+  "newFile": "prada-women-bag-2.webp"
+ },
+ {
+  "productId": 174,
+  "category": "womens-bags",
+  "oldName": "prada-women-bag",
+  "type": "images",
+  "number": 3,
+  "newFile": "prada-women-bag-3.webp"
+ },
+ {
+  "productId": 174,
+  "category": "womens-bags",
+  "oldName": "prada-women-bag",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "prada-women-bag.webp"
+ },
+ {
+  "productId": 175,
+  "category": "womens-bags",
+  "oldName": "white-faux-leather-backpack",
+  "type": "images",
+  "number": 1,
+  "newFile": "white-faux-leather-backpack-1.webp"
+ },
+ {
+  "productId": 175,
+  "category": "womens-bags",
+  "oldName": "white-faux-leather-backpack",
+  "type": "images",
+  "number": 2,
+  "newFile": "white-faux-leather-backpack-2.webp"
+ },
+ {
+  "productId": 175,
+  "category": "womens-bags",
+  "oldName": "white-faux-leather-backpack",
+  "type": "images",
+  "number": 3,
+  "newFile": "white-faux-leather-backpack-3.webp"
+ },
+ {
+  "productId": 175,
+  "category": "womens-bags",
+  "oldName": "white-faux-leather-backpack",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "white-faux-leather-backpack.webp"
+ },
+ {
+  "productId": 176,
+  "category": "womens-bags",
+  "oldName": "women-handbag-black",
+  "type": "images",
+  "number": 1,
+  "newFile": "women-handbag-black-1.webp"
+ },
+ {
+  "productId": 176,
+  "category": "womens-bags",
+  "oldName": "women-handbag-black",
+  "type": "images",
+  "number": 2,
+  "newFile": "women-handbag-black-2.webp"
+ },
+ {
+  "productId": 176,
+  "category": "womens-bags",
+  "oldName": "women-handbag-black",
+  "type": "images",
+  "number": 3,
+  "newFile": "women-handbag-black-3.webp"
+ },
+ {
+  "productId": 176,
+  "category": "womens-bags",
+  "oldName": "women-handbag-black",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "women-handbag-black.webp"
+ },
+ {
+  "productId": 177,
+  "category": "womens-dresses",
+  "oldName": "black-women's-gown",
+  "type": "images",
+  "number": 1,
+  "newFile": "black-womens-gown-1.webp"
+ },
+ {
+  "productId": 177,
+  "category": "womens-dresses",
+  "oldName": "black-women's-gown",
+  "type": "images",
+  "number": 2,
+  "newFile": "black-womens-gown-2.webp"
+ },
+ {
+  "productId": 177,
+  "category": "womens-dresses",
+  "oldName": "black-women's-gown",
+  "type": "images",
+  "number": 3,
+  "newFile": "black-womens-gown-3.webp"
+ },
+ {
+  "productId": 177,
+  "category": "womens-dresses",
+  "oldName": "black-women's-gown",
+  "type": "images",
+  "number": 4,
+  "newFile": "black-womens-gown-4.webp"
+ },
+ {
+  "productId": 177,
+  "category": "womens-dresses",
+  "oldName": "black-women's-gown",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "black-womens-gown.webp"
+ },
+ {
+  "productId": 178,
+  "category": "womens-dresses",
+  "oldName": "corset-leather-with-skirt",
+  "type": "images",
+  "number": 1,
+  "newFile": "corset-leather-with-skirt-1.webp"
+ },
+ {
+  "productId": 178,
+  "category": "womens-dresses",
+  "oldName": "corset-leather-with-skirt",
+  "type": "images",
+  "number": 2,
+  "newFile": "corset-leather-with-skirt-2.webp"
+ },
+ {
+  "productId": 178,
+  "category": "womens-dresses",
+  "oldName": "corset-leather-with-skirt",
+  "type": "images",
+  "number": 3,
+  "newFile": "corset-leather-with-skirt-3.webp"
+ },
+ {
+  "productId": 178,
+  "category": "womens-dresses",
+  "oldName": "corset-leather-with-skirt",
+  "type": "images",
+  "number": 4,
+  "newFile": "corset-leather-with-skirt-4.webp"
+ },
+ {
+  "productId": 178,
+  "category": "womens-dresses",
+  "oldName": "corset-leather-with-skirt",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "corset-leather-with-skirt.webp"
+ },
+ {
+  "productId": 179,
+  "category": "womens-dresses",
+  "oldName": "corset-with-black-skirt",
+  "type": "images",
+  "number": 1,
+  "newFile": "corset-with-black-skirt-1.webp"
+ },
+ {
+  "productId": 179,
+  "category": "womens-dresses",
+  "oldName": "corset-with-black-skirt",
+  "type": "images",
+  "number": 2,
+  "newFile": "corset-with-black-skirt-2.webp"
+ },
+ {
+  "productId": 179,
+  "category": "womens-dresses",
+  "oldName": "corset-with-black-skirt",
+  "type": "images",
+  "number": 3,
+  "newFile": "corset-with-black-skirt-3.webp"
+ },
+ {
+  "productId": 179,
+  "category": "womens-dresses",
+  "oldName": "corset-with-black-skirt",
+  "type": "images",
+  "number": 4,
+  "newFile": "corset-with-black-skirt-4.webp"
+ },
+ {
+  "productId": 179,
+  "category": "womens-dresses",
+  "oldName": "corset-with-black-skirt",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "corset-with-black-skirt.webp"
+ },
+ {
+  "productId": 180,
+  "category": "womens-dresses",
+  "oldName": "dress-pea",
+  "type": "images",
+  "number": 1,
+  "newFile": "dress-pea-1.webp"
+ },
+ {
+  "productId": 180,
+  "category": "womens-dresses",
+  "oldName": "dress-pea",
+  "type": "images",
+  "number": 2,
+  "newFile": "dress-pea-2.webp"
+ },
+ {
+  "productId": 180,
+  "category": "womens-dresses",
+  "oldName": "dress-pea",
+  "type": "images",
+  "number": 3,
+  "newFile": "dress-pea-3.webp"
+ },
+ {
+  "productId": 180,
+  "category": "womens-dresses",
+  "oldName": "dress-pea",
+  "type": "images",
+  "number": 4,
+  "newFile": "dress-pea-4.webp"
+ },
+ {
+  "productId": 180,
+  "category": "womens-dresses",
+  "oldName": "dress-pea",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "dress-pea.webp"
+ },
+ {
+  "productId": 181,
+  "category": "womens-dresses",
+  "oldName": "marni-red-&-black-suit",
+  "type": "images",
+  "number": 1,
+  "newFile": "marni-red-and-black-suit-1.webp"
+ },
+ {
+  "productId": 181,
+  "category": "womens-dresses",
+  "oldName": "marni-red-&-black-suit",
+  "type": "images",
+  "number": 2,
+  "newFile": "marni-red-and-black-suit-2.webp"
+ },
+ {
+  "productId": 181,
+  "category": "womens-dresses",
+  "oldName": "marni-red-&-black-suit",
+  "type": "images",
+  "number": 3,
+  "newFile": "marni-red-and-black-suit-3.webp"
+ },
+ {
+  "productId": 181,
+  "category": "womens-dresses",
+  "oldName": "marni-red-&-black-suit",
+  "type": "images",
+  "number": 4,
+  "newFile": "marni-red-and-black-suit-4.webp"
+ },
+ {
+  "productId": 181,
+  "category": "womens-dresses",
+  "oldName": "marni-red-&-black-suit",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "marni-red-and-black-suit.webp"
+ },
+ {
+  "productId": 182,
+  "category": "womens-jewellery",
+  "oldName": "green-crystal-earring",
+  "type": "images",
+  "number": 1,
+  "newFile": "green-crystal-earring-1.webp"
+ },
+ {
+  "productId": 182,
+  "category": "womens-jewellery",
+  "oldName": "green-crystal-earring",
+  "type": "images",
+  "number": 2,
+  "newFile": "green-crystal-earring-2.webp"
+ },
+ {
+  "productId": 182,
+  "category": "womens-jewellery",
+  "oldName": "green-crystal-earring",
+  "type": "images",
+  "number": 3,
+  "newFile": "green-crystal-earring-3.webp"
+ },
+ {
+  "productId": 182,
+  "category": "womens-jewellery",
+  "oldName": "green-crystal-earring",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "green-crystal-earring.webp"
+ },
+ {
+  "productId": 183,
+  "category": "womens-jewellery",
+  "oldName": "green-oval-earring",
+  "type": "images",
+  "number": 1,
+  "newFile": "green-oval-earring-1.webp"
+ },
+ {
+  "productId": 183,
+  "category": "womens-jewellery",
+  "oldName": "green-oval-earring",
+  "type": "images",
+  "number": 2,
+  "newFile": "green-oval-earring-2.webp"
+ },
+ {
+  "productId": 183,
+  "category": "womens-jewellery",
+  "oldName": "green-oval-earring",
+  "type": "images",
+  "number": 3,
+  "newFile": "green-oval-earring-3.webp"
+ },
+ {
+  "productId": 183,
+  "category": "womens-jewellery",
+  "oldName": "green-oval-earring",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "green-oval-earring.webp"
+ },
+ {
+  "productId": 184,
+  "category": "womens-jewellery",
+  "oldName": "tropical-earring",
+  "type": "images",
+  "number": 1,
+  "newFile": "tropical-earring-1.webp"
+ },
+ {
+  "productId": 184,
+  "category": "womens-jewellery",
+  "oldName": "tropical-earring",
+  "type": "images",
+  "number": 2,
+  "newFile": "tropical-earring-2.webp"
+ },
+ {
+  "productId": 184,
+  "category": "womens-jewellery",
+  "oldName": "tropical-earring",
+  "type": "images",
+  "number": 3,
+  "newFile": "tropical-earring-3.webp"
+ },
+ {
+  "productId": 184,
+  "category": "womens-jewellery",
+  "oldName": "tropical-earring",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "tropical-earring.webp"
+ },
+ {
+  "productId": 185,
+  "category": "womens-shoes",
+  "oldName": "black-&-brown-slipper",
+  "type": "images",
+  "number": 1,
+  "newFile": "black-and-brown-slipper-1.webp"
+ },
+ {
+  "productId": 185,
+  "category": "womens-shoes",
+  "oldName": "black-&-brown-slipper",
+  "type": "images",
+  "number": 2,
+  "newFile": "black-and-brown-slipper-2.webp"
+ },
+ {
+  "productId": 185,
+  "category": "womens-shoes",
+  "oldName": "black-&-brown-slipper",
+  "type": "images",
+  "number": 3,
+  "newFile": "black-and-brown-slipper-3.webp"
+ },
+ {
+  "productId": 185,
+  "category": "womens-shoes",
+  "oldName": "black-&-brown-slipper",
+  "type": "images",
+  "number": 4,
+  "newFile": "black-and-brown-slipper-4.webp"
+ },
+ {
+  "productId": 185,
+  "category": "womens-shoes",
+  "oldName": "black-&-brown-slipper",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "black-and-brown-slipper.webp"
+ },
+ {
+  "productId": 186,
+  "category": "womens-shoes",
+  "oldName": "calvin-klein-heel-shoes",
+  "type": "images",
+  "number": 1,
+  "newFile": "calvin-klein-heel-shoes-1.webp"
+ },
+ {
+  "productId": 186,
+  "category": "womens-shoes",
+  "oldName": "calvin-klein-heel-shoes",
+  "type": "images",
+  "number": 2,
+  "newFile": "calvin-klein-heel-shoes-2.webp"
+ },
+ {
+  "productId": 186,
+  "category": "womens-shoes",
+  "oldName": "calvin-klein-heel-shoes",
+  "type": "images",
+  "number": 3,
+  "newFile": "calvin-klein-heel-shoes-3.webp"
+ },
+ {
+  "productId": 186,
+  "category": "womens-shoes",
+  "oldName": "calvin-klein-heel-shoes",
+  "type": "images",
+  "number": 4,
+  "newFile": "calvin-klein-heel-shoes-4.webp"
+ },
+ {
+  "productId": 186,
+  "category": "womens-shoes",
+  "oldName": "calvin-klein-heel-shoes",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "calvin-klein-heel-shoes.webp"
+ },
+ {
+  "productId": 187,
+  "category": "womens-shoes",
+  "oldName": "golden-shoes-woman",
+  "type": "images",
+  "number": 1,
+  "newFile": "golden-shoes-woman-1.webp"
+ },
+ {
+  "productId": 187,
+  "category": "womens-shoes",
+  "oldName": "golden-shoes-woman",
+  "type": "images",
+  "number": 2,
+  "newFile": "golden-shoes-woman-2.webp"
+ },
+ {
+  "productId": 187,
+  "category": "womens-shoes",
+  "oldName": "golden-shoes-woman",
+  "type": "images",
+  "number": 3,
+  "newFile": "golden-shoes-woman-3.webp"
+ },
+ {
+  "productId": 187,
+  "category": "womens-shoes",
+  "oldName": "golden-shoes-woman",
+  "type": "images",
+  "number": 4,
+  "newFile": "golden-shoes-woman-4.webp"
+ },
+ {
+  "productId": 187,
+  "category": "womens-shoes",
+  "oldName": "golden-shoes-woman",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "golden-shoes-woman.webp"
+ },
+ {
+  "productId": 188,
+  "category": "womens-shoes",
+  "oldName": "pampi-shoes",
+  "type": "images",
+  "number": 1,
+  "newFile": "pampi-shoes-1.webp"
+ },
+ {
+  "productId": 188,
+  "category": "womens-shoes",
+  "oldName": "pampi-shoes",
+  "type": "images",
+  "number": 2,
+  "newFile": "pampi-shoes-2.webp"
+ },
+ {
+  "productId": 188,
+  "category": "womens-shoes",
+  "oldName": "pampi-shoes",
+  "type": "images",
+  "number": 3,
+  "newFile": "pampi-shoes-3.webp"
+ },
+ {
+  "productId": 188,
+  "category": "womens-shoes",
+  "oldName": "pampi-shoes",
+  "type": "images",
+  "number": 4,
+  "newFile": "pampi-shoes-4.webp"
+ },
+ {
+  "productId": 188,
+  "category": "womens-shoes",
+  "oldName": "pampi-shoes",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "pampi-shoes.webp"
+ },
+ {
+  "productId": 189,
+  "category": "womens-shoes",
+  "oldName": "red-shoes",
+  "type": "images",
+  "number": 1,
+  "newFile": "red-shoes-1.webp"
+ },
+ {
+  "productId": 189,
+  "category": "womens-shoes",
+  "oldName": "red-shoes",
+  "type": "images",
+  "number": 2,
+  "newFile": "red-shoes-2.webp"
+ },
+ {
+  "productId": 189,
+  "category": "womens-shoes",
+  "oldName": "red-shoes",
+  "type": "images",
+  "number": 3,
+  "newFile": "red-shoes-3.webp"
+ },
+ {
+  "productId": 189,
+  "category": "womens-shoes",
+  "oldName": "red-shoes",
+  "type": "images",
+  "number": 4,
+  "newFile": "red-shoes-4.webp"
+ },
+ {
+  "productId": 189,
+  "category": "womens-shoes",
+  "oldName": "red-shoes",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "red-shoes.webp"
+ },
+ {
+  "productId": 190,
+  "category": "womens-watches",
+  "oldName": "iwc-ingenieur-automatic-steel",
+  "type": "images",
+  "number": 1,
+  "newFile": "iwc-ingenieur-automatic-steel-1.webp"
+ },
+ {
+  "productId": 190,
+  "category": "womens-watches",
+  "oldName": "iwc-ingenieur-automatic-steel",
+  "type": "images",
+  "number": 2,
+  "newFile": "iwc-ingenieur-automatic-steel-2.webp"
+ },
+ {
+  "productId": 190,
+  "category": "womens-watches",
+  "oldName": "iwc-ingenieur-automatic-steel",
+  "type": "images",
+  "number": 3,
+  "newFile": "iwc-ingenieur-automatic-steel-3.webp"
+ },
+ {
+  "productId": 190,
+  "category": "womens-watches",
+  "oldName": "iwc-ingenieur-automatic-steel",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "iwc-ingenieur-automatic-steel.webp"
+ },
+ {
+  "productId": 191,
+  "category": "womens-watches",
+  "oldName": "rolex-cellini-moonphase",
+  "type": "images",
+  "number": 1,
+  "newFile": "rolex-cellini-moonphase-womens-watches-1.webp"
+ },
+ {
+  "productId": 191,
+  "category": "womens-watches",
+  "oldName": "rolex-cellini-moonphase",
+  "type": "images",
+  "number": 2,
+  "newFile": "rolex-cellini-moonphase-womens-watches-2.webp"
+ },
+ {
+  "productId": 191,
+  "category": "womens-watches",
+  "oldName": "rolex-cellini-moonphase",
+  "type": "images",
+  "number": 3,
+  "newFile": "rolex-cellini-moonphase-womens-watches-3.webp"
+ },
+ {
+  "productId": 191,
+  "category": "womens-watches",
+  "oldName": "rolex-cellini-moonphase",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "rolex-cellini-moonphase-womens-watches.webp"
+ },
+ {
+  "productId": 192,
+  "category": "womens-watches",
+  "oldName": "rolex-datejust-women",
+  "type": "images",
+  "number": 1,
+  "newFile": "rolex-datejust-women-1.webp"
+ },
+ {
+  "productId": 192,
+  "category": "womens-watches",
+  "oldName": "rolex-datejust-women",
+  "type": "images",
+  "number": 2,
+  "newFile": "rolex-datejust-women-2.webp"
+ },
+ {
+  "productId": 192,
+  "category": "womens-watches",
+  "oldName": "rolex-datejust-women",
+  "type": "images",
+  "number": 3,
+  "newFile": "rolex-datejust-women-3.webp"
+ },
+ {
+  "productId": 192,
+  "category": "womens-watches",
+  "oldName": "rolex-datejust-women",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "rolex-datejust-women.webp"
+ },
+ {
+  "productId": 193,
+  "category": "womens-watches",
+  "oldName": "watch-gold-for-women",
+  "type": "images",
+  "number": 1,
+  "newFile": "watch-gold-for-women-1.webp"
+ },
+ {
+  "productId": 193,
+  "category": "womens-watches",
+  "oldName": "watch-gold-for-women",
+  "type": "images",
+  "number": 2,
+  "newFile": "watch-gold-for-women-2.webp"
+ },
+ {
+  "productId": 193,
+  "category": "womens-watches",
+  "oldName": "watch-gold-for-women",
+  "type": "images",
+  "number": 3,
+  "newFile": "watch-gold-for-women-3.webp"
+ },
+ {
+  "productId": 193,
+  "category": "womens-watches",
+  "oldName": "watch-gold-for-women",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "watch-gold-for-women.webp"
+ },
+ {
+  "productId": 194,
+  "category": "womens-watches",
+  "oldName": "women's-wrist-watch",
+  "type": "images",
+  "number": 1,
+  "newFile": "womens-wrist-watch-1.webp"
+ },
+ {
+  "productId": 194,
+  "category": "womens-watches",
+  "oldName": "women's-wrist-watch",
+  "type": "images",
+  "number": 2,
+  "newFile": "womens-wrist-watch-2.webp"
+ },
+ {
+  "productId": 194,
+  "category": "womens-watches",
+  "oldName": "women's-wrist-watch",
+  "type": "images",
+  "number": 3,
+  "newFile": "womens-wrist-watch-3.webp"
+ },
+ {
+  "productId": 194,
+  "category": "womens-watches",
+  "oldName": "women's-wrist-watch",
+  "type": "thumbnails",
+  "number": null,
+  "newFile": "womens-wrist-watch.webp"
+ }
+]
