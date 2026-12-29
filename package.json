@@ -1,0 +1,12 @@
+{
+  "name": "nordicmarket",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.22.0" },
+  "scripts": {
+    "dev": "pnpm --filter @nordicmarket/web dev",
+    "build": "pnpm --filter @nordicmarket/web build",
+    "lint": "pnpm --filter @nordicmarket/web lint",
+    "typecheck": "pnpm --filter @nordicmarket/web typecheck"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "nordicmarket/api",
+  "type": "project",
+  "require": {
+    "php": "^8.4",
+    "ext-mbstring": "*",
+    "ext-pdo_mysql": "*"
+  },
+  "autoload": {
+    "psr-4": { "NordicMarket\\": "src/" }
+  },
+  "config": {
+    "platform": { "php": "8.4.0" },
+    "sort-packages": true
+  }
+}

@@ -1,0 +1,6 @@
+Options -Indexes
+RewriteEngine On
+
+# Everything that is not a real file goes to index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [L]
