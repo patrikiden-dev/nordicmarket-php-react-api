@@ -4,11 +4,13 @@ declare(strict_types=1);
 
 namespace NordicMarket\Features\Health;
 
+use NordicMarket\Shared\Http\JsonResponse;
+use NordicMarket\Shared\Http\Request;
+
 final class HealthController
 {
-    /** @return array{status: string, php: string} */
-    public function show(): array
+    public function show(Request $request): JsonResponse
     {
-        return ['status' => 'ok', 'php' => PHP_VERSION];
+        return JsonResponse::data(['status' => 'ok', 'php' => PHP_VERSION]);
     }
 }
