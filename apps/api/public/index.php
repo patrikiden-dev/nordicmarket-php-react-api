@@ -3,8 +3,10 @@
 declare(strict_types=1);
 
 use NordicMarket\Features\Health\HealthRoutes;
+use NordicMarket\Features\Products\ProductRoutes;
 use NordicMarket\Shared\Config\AppConfig;
 use NordicMarket\Shared\Config\EnvFile;
+use NordicMarket\Shared\Database\ConnectionFactory;
 use NordicMarket\Shared\Http\HttpException;
 use NordicMarket\Shared\Http\JsonResponse;
 use NordicMarket\Shared\Http\Request;
@@ -20,8 +22,11 @@ require dirname(__DIR__) . '/vendor/autoload.php';
 try {
     $config = AppConfig::fromArray(EnvFile::read(dirname(__DIR__) . '/.env'));
 
+    $database = static fn (): PDO => new ConnectionFactory($config->database)->create();
+
     $router = new Router();
     HealthRoutes::register($router);
+    ProductRoutes::register($router, $database);
 
     $response = $router->dispatch(Request::fromGlobals());
 } catch (HttpException $exception) {

@@ -15,7 +15,13 @@ final class Router
     public function add(string $method, string $path, Closure $handler): void
     {
         // /products/{slug} becomes the regex #^/products/(?<slug>[^/]+)$#
-        $pattern = preg_replace('/\\{([a-z][A-Za-z0-9]*)}/', '(?<$1>[^/]+)', preg_quote($path, '#'));
+        $pattern = preg_replace_callback(
+            '/[{]([a-zA-Z]+)[}]|[^{]+/',
+            static fn (array $match): string => isset($match[1])
+                ? "(?<{$match[1]}>[^/]+)"
+                : preg_quote($match[0], '#'),
+            $path,
+        );
 
         $this->routes[] = ['method' => $method, 'pattern' => "#^$pattern$#D", 'handler' => $handler];
     }

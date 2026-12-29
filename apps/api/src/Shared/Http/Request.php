@@ -64,6 +64,21 @@ final readonly class Request
         return is_string($value) ? $value : null;
     }
 
+    public function queryInt(string $name, int $default, int $min, int $max): int
+    {
+        if (!array_key_exists($name, $this->query)) {
+            return $default;
+        }
+
+        $value = filter_var($this->queryString($name), FILTER_VALIDATE_INT, [
+            'options' => ['min_range' => $min, 'max_range' => $max],
+        ]);
+
+        return $value !== false
+            ? $value
+            : throw new HttpException(400, 'invalid_parameter', "$name must be a number from $min to $max");
+    }
+
     public function param(string $name): string
     {
         return $this->params[$name] ?? throw new \LogicException("Route parameter {$name} does not exist.");
